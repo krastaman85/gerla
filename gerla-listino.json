@@ -1,7 +1,7 @@
 {
  "versione": 3,
- "data": "2026-11-28",
- "generato": "2026-11-28T14:09:11.931Z",
+ "data": "2026-11-29",
+ "generato": "2026-11-29T14:11:25.493Z",
  "nota": "Listino Gerla. Prezzi 'verificato' incrociati con fonti aperte; gli altri sono valori di riferimento da correggere allo scaffale.",
  "cambioEUR": 0.9157,
  "prezzi": {
@@ -5317,7 +5317,7 @@
    "diesel": 2.24,
    "elettrico_kwh": 0.35,
    "fonte": "Skrimpers (rilevazioni TCS)",
-   "data": "2026-11-28",
+   "data": "2026-11-29",
    "fonte_benzina": "Skrimpers (rilevazioni TCS)",
    "mese": "2026-11",
    "fonte_diesel": "Skrimpers (rilevazioni TCS)",
@@ -7097,7 +7097,7 @@
   }
  ],
  "rapporto": {
-  "data": "2026-11-28",
+  "data": "2026-11-29",
   "fonti": [],
   "cambioEUR": 0.9157,
   "cambioUSDCHF": 0.8357,
