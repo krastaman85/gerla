@@ -1,50 +1,50 @@
 {
  "versione": 3,
- "data": "2026-12-07",
- "generato": "2026-12-07T16:55:58.449Z",
+ "data": "2026-12-08",
+ "generato": "2026-12-08T15:13:00.495Z",
  "nota": "Listino Gerla. Prezzi 'verificato' incrociati con fonti aperte; gli altri sono valori di riferimento da correggere allo scaffale.",
  "cambioEUR": 0.9259,
  "prezzi": {
   "patate": 4.4,
-  "carote": 2.1,
+  "carote": 2.2,
   "cipolle": 2.1,
-  "aglio": 0.75,
+  "aglio": 1.25,
   "zucchine": 1.95,
-  "melanzane": 3.2,
-  "pomodori": 2.1,
-  "peperoni": 3.6,
+  "melanzane": 2.4,
+  "pomodori": 2.6,
+  "peperoni": 3.3,
   "insalata": 3,
-  "spinaci": 4.05,
-  "broccoli": 2.4,
-  "cavolfiore": 3.05,
-  "verza": 3.5,
-  "zucca": 3.5,
-  "finocchi": 2.9,
+  "spinaci": 3.95,
+  "broccoli": 1.85,
+  "cavolfiore": 2.8,
+  "verza": 2.5,
+  "zucca": 2.85,
+  "finocchi": 2.5,
   "porri": 4.6,
-  "sedano": 2.25,
+  "sedano": 1.75,
   "coste": 3.2,
   "funghi": 2.05,
-  "fagiolini": 2.3,
+  "fagiolini": 1.95,
   "piselli": 3.15,
   "minestrone": 4,
   "pelati": 1.4,
-  "passata": 1.7,
-  "mele": 1.6,
-  "banane": 3,
+  "passata": 2.5,
+  "mele": 2.8,
+  "banane": 2.7,
   "arance": 2.8,
-  "mandarini": 1.95,
+  "mandarini": 2.3,
   "pere": 2.95,
-  "pesche": 3.1,
+  "pesche": 3,
   "albicocche": 3.45,
   "fragole": 3.2,
   "uva": 1.3,
   "kiwi": 6,
-  "melone": 1.95,
+  "melone": 1.8,
   "susine": 2.5,
-  "limoni": 1.2,
+  "limoni": 0.9,
   "pettopollo": 14.8,
   "cosciapollo": 5.9,
-  "macinato": 7.25,
+  "macinato": 7.1,
   "spezzatino": 9.95,
   "fettine": 16.9,
   "luganighetta": 4.2,
@@ -52,15 +52,15 @@
   "prosccotto": 2.45,
   "proscrudo": 2.45,
   "salame": 1.4,
-  "tonno": 3.6,
-  "salmone": 3.95,
-  "merluzzo": 6.8,
+  "tonno": 3.7,
+  "salmone": 4,
+  "merluzzo": 8.75,
   "bastoncini": 3.65,
   "platessa": 9.5,
-  "lenticchie": 2.15,
+  "lenticchie": 1.15,
   "ceci": 1.95,
   "fagioli": 1.4,
-  "tofu": 1.1,
+  "tofu": 2.5,
   "latte": 1.5,
   "yogurtnat": 1.3,
   "yogurtfru": 2.2,
@@ -70,20 +70,20 @@
   "ricotta": 1.25,
   "burro": 2.7,
   "panna": 1.3,
-  "formaggino": 1.65,
-  "uova": 3.5,
+  "formaggino": 1.3,
+  "uova": 4.85,
   "pasta": 1.2,
   "riso": 2.9,
   "pane": 2.5,
   "paneint": 1.8,
   "farina": 1.65,
   "polenta": 1.55,
-  "couscous": 1.85,
+  "couscous": 1.45,
   "gnocchi": 1.4,
   "pizzasurg": 3.9,
-  "gallette": 1.2,
+  "gallette": 2.25,
   "latteveg": 1.6,
-  "avena": 0.9,
+  "avena": 1.1,
   "cornflakes": 1.35,
   "fettebis": 1.2,
   "biscotti": 5.3,
@@ -94,9 +94,9 @@
   "zucchero": 3.1,
   "spezie": 1.05,
   "dado": 0.9,
-  "pesto": 2.25,
-  "marmellata": 1.65,
-  "miele": 3.95,
+  "pesto": 1.9,
+  "marmellata": 1.9,
+  "miele": 4,
   "cremacacao": 5,
   "maionese": 1.9,
   "caffe": 8.4,
@@ -104,7 +104,7 @@
   "cioccolato": 0.9,
   "noci": 2,
   "mandorle": 2.85,
-  "acqua": 3.4,
+  "acqua": 3.35,
   "succo": 2,
   "sciroppo": 2.25,
   "detbucato": 9.9,
@@ -126,11 +126,11 @@
   "rasoi": 3.95,
   "fazzoletti": 2.5,
   "seppioline": 11.9,
-  "orata": 10.75,
-  "gamberetti": 4.4,
+  "orata": 7.15,
+  "gamberetti": 4.35,
   "salmone_surg": 11.9,
   "pollo_intero": 13.8,
-  "fesa_tacchino": 3.75,
+  "fesa_tacchino": 3.25,
   "salsiccia_pollo": 6.9,
   "manzo_stufato": 14.9,
   "uova_bio": 4.95,
@@ -139,7 +139,7 @@
   "latte_intero_uht": 9.6,
   "mozzarella_grande": 4.5,
   "grana_grattugiato": 6.5,
-  "insalata_iceberg": 1.5,
+  "insalata_iceberg": 2,
   "misticanza": 1.2,
   "pomodoro_ramo": 5,
   "zucchine_gialle": 4.2,
@@ -151,7 +151,7 @@
   "mele_bio": 4.8,
   "arance_succo": 4.75,
   "banane_bio": 3.6,
-  "frutta_secca_snack": 5.9,
+  "frutta_secca_snack": 5.85,
   "pane_integrale_grande": 4.5,
   "pasta_lunga": 4.2,
   "riso_parboiled": 4.5,
@@ -164,7 +164,7 @@
   "ceci_secchi": 3.2,
   "fagioli_secchi": 3.5,
   "brodo_veg_bio": 3.7,
-  "tisane": 1.9,
+  "tisane": 1.85,
   "caffe_macinato": 4.9,
   "succo_ace": 1.6,
   "acqua_frizzante_pet": 3.2,
@@ -190,7 +190,7 @@
   "farrospezzato": 5.55,
   "cusgf": 4.5,
   "sogliola": 13.9,
-  "salmerino": 11.5,
+  "salmerino": 11.9,
   "capesante": 8.3,
   "astice": 10.3,
   "quaglie": 12.9,
@@ -232,7 +232,7 @@
   "wasabi": 3.9,
   "zenzerosott": 3.5,
   "acetoriso": 3.2,
-  "sesamo": 1.75,
+  "sesamo": 1.5,
   "miso": 4.35,
   "ramen": 3.5,
   "gyoza": 6.9,
@@ -286,7 +286,7 @@
   "risojasmine": 4.9,
   "anatralaccata": 7.9,
   "tempeh": 4,
-  "seitan": 3.15,
+  "seitan": 2.85,
   "formaggioveg": 5.5,
   "lattavena": 2.2,
   "yogurtsoia": 2.9,
@@ -305,7 +305,7 @@
   "pomodorosanmarzano": 2.9,
   "origanosecco": 0.8,
   "burroghee": 13.8,
-  "pancarre": 1.2,
+  "pancarre": 1.35,
   "wurstelveg": 4.5,
   "insalatapronta": 3.2,
   "zuppapronta": 3.9,
@@ -322,7 +322,7 @@
   "tartufonero": 39,
   "barbabietola": 2,
   "topinambur": 4.9,
-  "indivia": 2.8,
+  "indivia": 2,
   "pomodoricuore": 6.9,
   "mirtilli": 2.65,
   "lamponi": 2.65,
@@ -332,7 +332,7 @@
   "frutasecmix": 2.2,
   "stinco": 13.9,
   "guancia": 15.9,
-  "galletto": 27.55,
+  "galletto": 25.45,
   "tacchinofette": 9.5,
   "bollito": 21.9,
   "salamella": 5.85,
@@ -358,7 +358,7 @@
   "senapedijon": 3.1,
   "salsapomodoroP": 3.5,
   "cremabalsamica": 4.9,
-  "oliolino": 7.6,
+  "oliolino": 7.9,
   "fiocchipatate": 2.5,
   "brodocarne": 3.2,
   "vinodolce": 14.9,
@@ -398,16 +398,16 @@
   "spinacifr": 3.5,
   "patatedolci": 4.5,
   "sedanorapa": 2.8,
-  "mais": 1.15,
+  "mais": 1.1,
   "pomodorisecchi": 2.65,
   "wok": 3.9,
   "edamame": 2.95,
-  "zenzero": 0.9,
+  "zenzero": 0.8,
   "prezzemolo": 1.45,
   "rosmarino": 2.2,
   "peperoncino": 1.9,
   "scalogno": 1.15,
-  "ciliegie": 3.95,
+  "ciliegie": 3.25,
   "fichi": 5.25,
   "cachi": 2.5,
   "melagrana": 1.5,
@@ -417,10 +417,10 @@
   "prugnesecche": 3.9,
   "albicoccheS": 4.5,
   "fruttasecca": 5.9,
-  "tacchino": 14.9,
+  "tacchino": 15,
   "macinatopollo": 9.5,
   "costine": 13.9,
-  "lonza": 15,
+  "lonza": 15.5,
   "cotolettav": 22,
   "hamburgerp": 7.9,
   "cordonbleu": 4.8,
@@ -433,7 +433,7 @@
   "persico": 14.9,
   "tonnofresco": 14.9,
   "sgombro": 8.3,
-  "sardine": 2,
+  "sardine": 2.4,
   "acciughe": 1.05,
   "surimi": 3.5,
   "seppie": 9.9,
@@ -442,34 +442,34 @@
   "feta": 2.5,
   "robiola": 3.5,
   "quark": 1.25,
-  "skyr": 2.25,
-  "kefir": 2.7,
+  "skyr": 2.55,
+  "kefir": 2.95,
   "lattesenzalatt": 2.1,
   "emmental": 4.75,
   "raclette": 7.45,
-  "fonduta": 10,
+  "fonduta": 9.9,
   "bufala": 2.25,
   "pannaacida": 2.2,
   "pastaint": 3.2,
   "pastagf": 4.9,
-  "basmati": 3.6,
+  "basmati": 4,
   "risointegrale": 2.9,
   "quinoa": 4.45,
   "bulgur": 3.2,
   "orzo": 1.95,
-  "farro": 2,
+  "farro": 1.4,
   "noodles": 2.9,
   "tortellini": 4.5,
   "ravioli": 4.9,
   "panegf": 4.9,
   "tortillas": 3.2,
-  "piadina": 3.7,
+  "piadina": 3.15,
   "pangrattato": 1,
   "farinaint": 2,
   "patatinesurg": 3.5,
   "muesli": 3.5,
   "granola": 5.55,
-  "burroarachidi": 3.65,
+  "burroarachidi": 3,
   "lattemandorla": 1.6,
   "cerealicioc": 4.2,
   "biscottiint": 3.5,
@@ -480,7 +480,7 @@
   "origano": 1.9,
   "ketchup": 2.15,
   "salsasoia": 3.2,
-  "brodoveg": 3.25,
+  "brodoveg": 3.3,
   "pestorosso": 3.9,
   "maisscatola": 1.8,
   "carciofini": 3.9,
@@ -492,7 +492,7 @@
   "birraart": 4.5,
   "analcolico": 7.9,
   "tonica": 5.9,
-  "capsule": 4.25,
+  "capsule": 4.35,
   "cioccolatapolv": 4.5,
   "candeggina": 2.5,
   "anticalcare": 4.5,
@@ -505,7 +505,7 @@
   "filettomanzo": 18,
   "entrecote": 19.95,
   "arrostovitello": 51,
-  "coniglio": 14.9,
+  "coniglio": 14.55,
   "anatra": 11.9,
   "agnello": 15.25,
   "bresaola": 7.05,
@@ -513,29 +513,29 @@
   "speck": 2.15,
   "salsicciagr": 5.55,
   "salmoneaff": 4.95,
-  "gamberi": 5.85,
+  "gamberi": 5.8,
   "branzino": 8.95,
-  "cozze": 11.4,
+  "cozze": 10.5,
   "vongole": 9.9,
   "calamari": 9.9,
   "parmigiano": 2.1,
   "gorgonzola": 2.65,
-  "brie": 2.4,
+  "brie": 1.8,
   "burrata": 4.1,
   "mascarpone": 1.35,
   "pannamontare": 1.35,
   "yogurtgreco": 4,
   "gelato": 5.5,
-  "carnaroli": 3.9,
+  "carnaroli": 2.75,
   "lasagne": 3.2,
   "pastauovo": 3.5,
   "focaccia": 3.9,
   "grissini": 2.5,
   "crackers": 2.2,
-  "baguette": 1.5,
+  "baguette": 1.45,
   "brioche": 3.5,
   "savoiardi": 3.2,
-  "lievito": 0.65,
+  "lievito": 0.7,
   "pomodorini": 2.6,
   "rucola": 2.5,
   "basilico": 3.5,
@@ -544,8 +544,8 @@
   "radicchio": 1.65,
   "carciofi": 6.6,
   "avocado": 1.3,
-  "fruttibosco": 2.45,
-  "ananas": 2,
+  "fruttibosco": 1.8,
+  "ananas": 1.6,
   "anguria": 2,
   "olive": 4.4,
   "capperi": 2.5,
@@ -592,7 +592,7 @@
   "popcorn": 4.5,
   "olive_verdi": 3.5,
   "sottaceti": 5.25,
-  "mais_dolce2": 1.8,
+  "mais_dolce2": 1.7,
   "legumimisti": 2.2,
   "zuppalegumi": 3.9,
   "passatabio2": 3.9,
@@ -605,7 +605,7 @@
   "cioccolatte": 2.25,
   "biscottifrolla": 3.9,
   "gelatoveg": 6.9,
-  "sorbetto": 3.4,
+  "sorbetto": 3.45,
   "tisanefrutta": 3.5,
   "energydrink": 2.4,
   "birranalc": 6.9,
@@ -629,25 +629,25 @@
   "patate": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
+    "migros",
     "denner",
     "topcc",
-    "lidlch",
-    "migros",
-    "prodega"
+    "prodega",
+    "lidlch"
    ]
   },
   "carote": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "coop",
     "aldi",
+    "coop",
     "migros",
     "lidlch",
     "denner",
@@ -658,7 +658,7 @@
   "cipolle": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -672,11 +672,11 @@
   "aglio": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "aldi",
     "lidlch",
+    "aldi",
     "denner",
     "ottos",
     "coop",
@@ -687,41 +687,42 @@
   "zucchine": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
-    "lidlch",
-    "prodega",
     "topcc",
+    "denner",
+    "prodega",
     "migros",
-    "denner"
+    "lidlch"
    ]
   },
   "melanzane": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "coop",
-    "topcc",
     "prodega",
+    "topcc",
+    "lidlch",
+    "denner",
     "migros"
    ]
   },
   "pomodori": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
     "migros",
+    "ottos",
     "coop",
     "denner",
-    "ottos",
     "lidlch",
     "topcc"
    ]
@@ -729,14 +730,14 @@
   "peperoni": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "migros",
+    "denner",
     "aldi",
     "lidlch",
-    "denner",
     "topcc",
     "prodega"
    ]
@@ -744,12 +745,12 @@
   "insalata": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
-    "lidlch",
     "coop",
+    "lidlch",
     "denner",
     "topcc"
    ]
@@ -757,7 +758,7 @@
   "spinaci": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -770,66 +771,70 @@
   },
   "broccoli": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "migros",
-    "lidlch",
     "coop",
+    "lidlch",
     "aldi",
+    "denner",
+    "migros",
     "topcc",
     "prodega"
    ]
   },
   "cavolfiore": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "coop",
     "aldi",
     "migros",
     "prodega",
-    "topcc",
-    "coop",
-    "lidlch"
+    "lidlch",
+    "denner",
+    "topcc"
    ]
   },
   "verza": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
-    "coop",
     "topcc",
+    "denner",
+    "migros",
+    "lidlch",
     "prodega",
-    "migros"
+    "coop"
    ]
   },
   "zucca": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "prodega",
-    "lidlch",
-    "aldi",
+    "denner",
     "migros",
-    "coop"
+    "lidlch",
+    "aldi"
    ]
   },
   "finocchi": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "prodega",
     "lidlch",
+    "prodega",
+    "denner",
     "topcc",
     "coop",
     "migros"
@@ -837,28 +842,30 @@
   },
   "porri": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
     "prodega",
     "denner",
     "aldi",
+    "ottos",
     "coop",
     "topcc"
    ]
   },
   "sedano": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
     "topcc",
     "lidlch",
+    "denner",
     "prodega"
    ]
   },
@@ -868,7 +875,7 @@
   "funghi": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -882,7 +889,7 @@
   "fagiolini": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -890,28 +897,28 @@
     "migros",
     "coop",
     "denner",
-    "topcc",
-    "ottos"
+    "ottos",
+    "topcc"
    ]
   },
   "piselli": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "aldi",
     "migros",
     "topcc",
-    "denner",
-    "lidlch"
+    "lidlch",
+    "denner"
    ]
   },
   "minestrone": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -926,7 +933,7 @@
   "pelati": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -935,13 +942,12 @@
   },
   "passata": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 5,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "ottos",
-    "denner",
     "aldi",
     "migros",
     "topcc"
@@ -950,27 +956,28 @@
   "mele": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
+    "denner",
     "lidlch",
     "topcc",
-    "migros",
-    "denner"
+    "migros"
    ]
   },
   "banane": {
    "q": "negozio",
-   "n": 7,
-   "data": "2026-12-01",
+   "n": 8,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
+    "lidlch",
+    "denner",
     "coop",
     "ottos",
     "aldi",
-    "lidlch",
     "migros",
     "prodega"
    ]
@@ -978,55 +985,53 @@
   "arance": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "coop",
-    "topcc",
     "denner",
-    "prodega",
+    "coop",
     "lidlch",
+    "topcc",
+    "prodega",
     "migros"
    ]
   },
   "mandarini": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
-    "topcc",
     "denner",
     "lidlch",
     "migros",
+    "topcc",
     "prodega"
    ]
   },
   "pere": {
    "q": "negozio",
-   "n": 7,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
     "topcc",
-    "aldi",
+    "denner",
     "prodega",
-    "lidlch",
-    "denner"
+    "lidlch"
    ]
   },
   "pesche": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 4,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
-    "aldi",
     "denner",
     "topcc"
    ]
@@ -1034,7 +1039,7 @@
   "albicocche": {
    "q": "negozio",
    "n": 8,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1050,27 +1055,27 @@
   "fragole": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
-    "topcc",
-    "aldi",
     "lidlch",
+    "aldi",
     "denner",
+    "topcc",
     "ottos"
    ]
   },
   "uva": {
    "q": "negozio",
    "n": 8,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "coop",
     "lidlch",
     "denner",
+    "coop",
     "topcc",
     "ottos",
     "aldi",
@@ -1081,7 +1086,7 @@
   "kiwi": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1092,22 +1097,22 @@
   "melone": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "aligro",
     "lidlch",
     "topcc",
-    "prodega",
     "denner",
-    "migros"
+    "migros",
+    "prodega"
    ]
   },
   "susine": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1120,22 +1125,22 @@
   "limoni": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "denner",
     "coop",
     "aldi",
+    "topcc",
     "prodega",
-    "lidlch",
-    "topcc"
+    "lidlch"
    ]
   },
   "pettopollo": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -1150,7 +1155,7 @@
   "cosciapollo": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -1164,22 +1169,22 @@
   "macinato": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "prodega",
     "lidlch",
     "coop",
-    "denner",
     "aldi",
+    "denner",
     "topcc"
    ]
   },
   "spezzatino": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -1194,7 +1199,7 @@
   "luganighetta": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1207,11 +1212,11 @@
   "wurstel": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "aldi",
     "lidlch",
+    "aldi",
     "coop",
     "topcc",
     "denner",
@@ -1230,30 +1235,30 @@
   "proscrudo": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "lidlch",
     "coop",
     "aldi",
     "migros",
     "prodega",
     "denner",
-    "topcc",
-    "lidlch"
+    "topcc"
    ]
   },
   "salame": {
    "q": "negozio",
    "n": 8,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "aldi",
     "coop",
     "migros",
     "denner",
     "ottos",
+    "lidlch",
     "topcc",
     "prodega"
    ]
@@ -1261,7 +1266,7 @@
   "tonno": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -1276,22 +1281,22 @@
   "salmone": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
-    "aldi",
-    "prodega",
+    "topcc",
     "denner",
     "lidlch",
-    "topcc"
+    "prodega",
+    "aldi"
    ]
   },
   "merluzzo": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "prodega",
@@ -1301,11 +1306,11 @@
   "bastoncini": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "aldi",
+    "lidlch",
     "migros",
     "coop",
     "topcc",
@@ -1315,7 +1320,7 @@
   "platessa": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -1327,30 +1332,30 @@
   "lenticchie": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
     "coop",
+    "migros",
     "topcc",
     "aldi",
-    "migros",
     "denner",
-    "prodega"
+    "ottos"
    ]
   },
   "ceci": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
-    "aldi",
     "coop",
     "topcc",
     "lidlch",
-    "denner"
+    "denner",
+    "aldi"
    ]
   },
   "fagioli": {
@@ -1358,8 +1363,8 @@
   },
   "tofu": {
    "q": "negozio",
-   "n": 8,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1367,29 +1372,28 @@
     "ottos",
     "denner",
     "coop",
-    "lidlch",
     "topcc",
-    "aldi"
+    "lidlch"
    ]
   },
   "latte": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
     "topcc",
-    "aldi",
     "lidlch",
+    "aldi",
     "denner"
    ]
   },
   "yogurtnat": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -1399,7 +1403,7 @@
   "yogurtfru": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -1413,11 +1417,11 @@
   "mozzarella": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "aldi",
+    "lidlch",
     "coop",
     "migros",
     "denner"
@@ -1426,7 +1430,7 @@
   "semiduro": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -1440,28 +1444,28 @@
   "ricotta": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
     "coop",
     "migros",
+    "topcc",
     "aldi",
-    "denner",
-    "topcc"
+    "denner"
    ]
   },
   "burro": {
    "q": "negozio",
    "n": 8,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
     "lidlch",
-    "aldi",
     "denner",
+    "aldi",
     "ottos",
     "topcc",
     "prodega"
@@ -1469,44 +1473,44 @@
   },
   "panna": {
    "q": "negozio",
-   "n": 4,
-   "data": "2026-12-01",
+   "n": 3,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
-    "denner",
-    "coop",
-    "lidlch"
+    "lidlch",
+    "denner"
    ]
   },
   "formaggino": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "lidlch",
     "migros",
     "topcc",
-    "aldi",
     "denner",
+    "aldi",
     "ottos"
    ]
   },
   "uova": {
    "q": "negozio",
-   "n": 7,
-   "data": "2026-12-01",
+   "n": 8,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "prodega",
-    "lidlch",
     "topcc",
+    "lidlch",
     "migros",
-    "aligro",
-    "aldi"
+    "aldi",
+    "denner",
+    "aligro"
    ]
   },
   "pasta": {
@@ -1521,7 +1525,7 @@
   "riso": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -1536,7 +1540,7 @@
   "pane": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1551,7 +1555,7 @@
   "paneint": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -1564,22 +1568,22 @@
   "farina": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "ottos",
     "topcc",
     "denner",
-    "migros",
     "coop",
     "lidlch",
-    "aldi"
+    "aldi",
+    "migros"
    ]
   },
   "polenta": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -1590,7 +1594,7 @@
   "couscous": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -1603,15 +1607,16 @@
   },
   "gnocchi": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
     "coop",
     "migros",
     "aldi",
-    "topcc"
+    "topcc",
+    "prodega"
    ]
   },
   "pizzasurg": {
@@ -1628,7 +1633,7 @@
   "gallette": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -1641,7 +1646,7 @@
   "latteveg": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -1654,22 +1659,22 @@
   "avena": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
     "migros",
     "denner",
     "topcc",
-    "ottos",
     "aldi",
-    "coop"
+    "coop",
+    "ottos"
    ]
   },
   "cornflakes": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1681,7 +1686,7 @@
   "fettebis": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -1693,7 +1698,7 @@
   "biscotti": {
    "q": "negozio",
    "n": 8,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -1708,27 +1713,28 @@
   },
   "olio": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
     "coop",
     "aldi",
     "ottos",
-    "migros"
+    "migros",
+    "lidlch"
    ]
   },
   "oliosem": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "denner",
     "topcc",
-    "coop",
+    "denner",
     "lidlch",
+    "coop",
     "migros",
     "aldi"
    ]
@@ -1736,7 +1742,7 @@
   "aceto": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -1751,7 +1757,7 @@
   "zucchero": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1764,7 +1770,7 @@
   "spezie": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -1775,7 +1781,7 @@
   "dado": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -1790,22 +1796,22 @@
   "pesto": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "migros",
     "lidlch",
+    "migros",
     "aldi",
     "denner",
-    "ottos",
     "topcc",
+    "ottos",
     "coop"
    ]
   },
   "marmellata": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -1817,8 +1823,8 @@
   },
   "miele": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -1826,7 +1832,8 @@
     "migros",
     "coop",
     "topcc",
-    "aldi"
+    "aldi",
+    "ottos"
    ]
   },
   "cremacacao": {
@@ -1843,12 +1850,12 @@
   "maionese": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "aldi",
     "lidlch",
     "migros",
-    "aldi",
     "coop",
     "topcc",
     "ottos"
@@ -1857,7 +1864,7 @@
   "caffe": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1868,7 +1875,7 @@
   "te": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -1882,7 +1889,7 @@
   "cioccolato": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -1892,12 +1899,13 @@
   },
   "noci": {
    "q": "negozio",
-   "n": 4,
-   "data": "2026-12-01",
+   "n": 5,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
     "coop",
+    "aldi",
     "migros",
     "prodega"
    ]
@@ -1905,7 +1913,7 @@
   "mandorle": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -1920,21 +1928,21 @@
   "acqua": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "denner",
     "aldi",
     "lidlch",
-    "migros",
+    "denner",
     "topcc",
-    "coop"
+    "coop",
+    "migros"
    ]
   },
   "succo": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1948,7 +1956,7 @@
   "sciroppo": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -1979,11 +1987,11 @@
   "cartacucina": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "migros",
     "ottos",
+    "migros",
     "aligro"
    ]
   },
@@ -1999,7 +2007,7 @@
   "saponemani": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "prodega",
@@ -2018,7 +2026,7 @@
   "spazzolino": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -2036,7 +2044,7 @@
   "rasoi": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -2052,22 +2060,21 @@
   },
   "orata": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 5,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "migros",
     "coop",
-    "aldi",
+    "topcc",
     "denner",
-    "lidlch",
-    "prodega"
+    "aldi",
+    "lidlch"
    ]
   },
   "gamberetti": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -2085,7 +2092,7 @@
   "pollo_intero": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -2095,13 +2102,13 @@
   "fesa_tacchino": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "migros",
-    "topcc",
     "aldi",
+    "topcc",
     "lidlch",
     "prodega"
    ]
@@ -2115,7 +2122,7 @@
   "uova_bio": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -2141,22 +2148,22 @@
   "insalata_iceberg": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "ottos",
-    "denner",
     "coop",
     "topcc",
+    "denner",
+    "prodega",
     "migros",
-    "prodega"
+    "lidlch"
    ]
   },
   "misticanza": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -2168,14 +2175,14 @@
   "pomodoro_ramo": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "denner",
+    "coop",
     "migros",
     "lidlch",
-    "coop",
     "topcc",
-    "denner",
     "prodega"
    ]
   },
@@ -2200,7 +2207,7 @@
   "mele_bio": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -2210,7 +2217,7 @@
   "arance_succo": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -2223,7 +2230,7 @@
   },
   "frutta_secca_snack": {
    "q": "verificato",
-   "n": 6,
+   "n": 5,
    "data": "2026-03-05",
    "fonte": "off-prices",
    "negozi": [
@@ -2252,10 +2259,11 @@
   },
   "marmellata_bio": {
    "q": "negozio",
-   "n": 2,
-   "data": "2026-12-01",
+   "n": 3,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "lidlch",
     "aldi",
     "coop"
    ]
@@ -2263,7 +2271,7 @@
   "olio_extra_bio": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -2285,7 +2293,7 @@
   "brodo_veg_bio": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -2295,13 +2303,13 @@
   "tisane": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
     "coop",
-    "topcc",
     "migros",
+    "topcc",
     "prodega",
     "aligro"
    ]
@@ -2312,7 +2320,7 @@
   "succo_ace": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -2372,7 +2380,7 @@
   "lupini": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -2406,7 +2414,7 @@
   "salmerino": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -2416,7 +2424,7 @@
   "capesante": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -2426,7 +2434,7 @@
   "astice": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -2473,7 +2481,7 @@
   "gelatina": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -2545,11 +2553,11 @@
   "nori": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "coop",
     "migros",
+    "coop",
     "topcc"
    ]
   },
@@ -2571,7 +2579,7 @@
   "sesamo": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -2584,7 +2592,7 @@
   "miso": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -2625,21 +2633,21 @@
   "nachos": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "ottos",
+    "aldi",
     "lidlch",
     "coop",
-    "aldi",
-    "migros",
-    "topcc"
+    "topcc",
+    "migros"
    ]
   },
   "fagiolineri": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -2658,11 +2666,11 @@
   "lime": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "topcc",
     "prodega",
+    "topcc",
     "migros"
    ]
   },
@@ -2681,7 +2689,7 @@
   "cumino": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -2722,7 +2730,7 @@
   "lattecocco": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -2738,7 +2746,7 @@
   "naan": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -2751,7 +2759,7 @@
   "lenticchierosse": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -2767,7 +2775,7 @@
   "hummus": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -2783,13 +2791,17 @@
   },
   "pita": {
    "q": "negozio",
-   "n": 3,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
-    "aldi"
+    "topcc",
+    "denner",
+    "aldi",
+    "lidlch",
+    "ottos"
    ]
   },
   "falafel": {
@@ -2801,7 +2813,7 @@
   "tzatziki": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -2835,7 +2847,7 @@
   "arachidi": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -2856,12 +2868,12 @@
   "anatralaccata": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
-    "coop",
     "ottos",
+    "coop",
     "lidlch",
     "denner"
    ]
@@ -2869,26 +2881,26 @@
   "tempeh": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "coop",
     "migros",
+    "coop",
     "prodega"
    ]
   },
   "seitan": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "ottos",
     "prodega",
-    "lidlch",
-    "migros",
     "topcc",
-    "coop"
+    "migros",
+    "coop",
+    "lidlch"
    ]
   },
   "formaggioveg": {
@@ -2903,7 +2915,7 @@
   "lievitoalim": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -2912,7 +2924,7 @@
   },
   "burgerveg": {
    "q": "verificato",
-   "n": 4,
+   "n": 6,
    "data": "2026-08-04",
    "fonte": "off-prices",
    "negozi": [
@@ -2926,14 +2938,14 @@
   "semichia": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "denner",
     "migros",
-    "aldi",
     "lidlch",
+    "aldi",
     "topcc"
    ]
   },
@@ -2949,7 +2961,7 @@
   "farina00": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -2985,7 +2997,7 @@
   "origanosecco": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -2998,7 +3010,7 @@
   "burroghee": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-11-24",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3008,7 +3020,7 @@
   "pancarre": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3033,7 +3045,7 @@
   "ghiaccio": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3067,7 +3079,7 @@
   "barbabietola": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -3085,12 +3097,12 @@
   "indivia": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "migros",
     "lidlch",
     "coop",
+    "migros",
     "denner",
     "prodega"
    ]
@@ -3101,7 +3113,7 @@
   "mirtilli": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3116,7 +3128,7 @@
   "lamponi": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -3139,7 +3151,7 @@
   "frutasecmix": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -3159,10 +3171,11 @@
   },
   "galletto": {
    "q": "negozio",
-   "n": 2,
-   "data": "2026-12-01",
+   "n": 3,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "migros",
     "coop",
     "topcc"
    ]
@@ -3170,7 +3183,7 @@
   "tacchinofette": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3181,7 +3194,7 @@
   "bollito": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3194,15 +3207,15 @@
   "salamella": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "aldi",
     "topcc",
     "prodega",
-    "coop",
-    "lidlch"
+    "lidlch",
+    "coop"
    ]
   },
   "prosciuttocrudo24": {
@@ -3214,7 +3227,7 @@
   "gamberoni": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -3227,7 +3240,7 @@
   "salmonebio": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3277,7 +3290,7 @@
   },
   "confettureextra": {
    "q": "verificato",
-   "n": 5,
+   "n": 6,
    "data": "2025-10-10",
    "fonte": "off-prices",
    "negozi": [
@@ -3290,7 +3303,7 @@
   "senapedijon": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3307,7 +3320,7 @@
   "oliolino": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3330,7 +3343,7 @@
   "sidro": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3378,7 +3391,7 @@
   "ossobuco": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3391,7 +3404,7 @@
   "capriolo": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -3404,7 +3417,7 @@
   "trippa": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3424,7 +3437,7 @@
   "cicoria": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3439,7 +3452,7 @@
   "castagne": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3468,7 +3481,7 @@
   "paneseg": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3481,23 +3494,23 @@
   "cetrioli": {
    "q": "negozio",
    "n": 8,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "denner",
     "migros",
     "ottos",
-    "aldi",
-    "coop",
     "prodega",
+    "aldi",
+    "lidlch",
+    "coop",
     "topcc"
    ]
   },
   "cavolini": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -3515,7 +3528,7 @@
   "ravanelli": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3525,14 +3538,14 @@
   "songino": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
     "migros",
-    "coop",
     "denner",
     "topcc",
+    "coop",
     "prodega"
    ]
   },
@@ -3544,34 +3557,33 @@
   },
   "sedanorapa": {
    "q": "negozio",
-   "n": 4,
-   "data": "2026-12-01",
+   "n": 5,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "lidlch",
+    "denner",
     "migros",
     "prodega"
    ]
   },
   "mais": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 4,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
-    "ottos",
     "migros",
-    "coop",
-    "topcc",
-    "prodega"
+    "lidlch",
+    "denner",
+    "coop"
    ]
   },
   "pomodorisecchi": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -3586,7 +3598,7 @@
   "edamame": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3599,21 +3611,23 @@
   },
   "zenzero": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "topcc",
+    "migros",
     "coop",
     "lidlch",
     "ottos",
+    "denner",
+    "topcc",
     "aldi"
    ]
   },
   "prezzemolo": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3629,7 +3643,7 @@
   "scalogno": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3640,13 +3654,14 @@
   },
   "ciliegie": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
     "topcc",
     "migros",
+    "lidlch",
     "coop",
     "aldi"
    ]
@@ -3654,7 +3669,7 @@
   "fichi": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3668,7 +3683,7 @@
   "cachi": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3680,13 +3695,13 @@
   "melagrana": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "migros",
     "coop",
-    "denner",
-    "topcc"
+    "migros",
+    "topcc",
+    "denner"
    ]
   },
   "mango": {
@@ -3695,7 +3710,7 @@
   "datteri": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -3710,7 +3725,7 @@
   "uvetta": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3732,7 +3747,7 @@
   "tacchino": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "prodega",
@@ -3747,7 +3762,7 @@
   "macinatopollo": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3760,7 +3775,7 @@
   "lonza": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3791,7 +3806,7 @@
   "pancetta": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3808,12 +3823,12 @@
   "cervo": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "coop",
-    "denner",
     "migros",
+    "denner",
+    "coop",
     "aldi",
     "prodega"
    ]
@@ -3824,7 +3839,7 @@
   "trota": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3844,7 +3859,7 @@
   "sgombro": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3854,13 +3869,12 @@
   },
   "sardine": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 4,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "migros",
-    "topcc",
     "aldi",
     "denner"
    ]
@@ -3868,15 +3882,15 @@
   "acciughe": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "topcc",
     "ottos",
     "prodega",
-    "migros",
     "lidlch",
+    "migros",
     "aldi"
    ]
   },
@@ -3895,7 +3909,7 @@
   "feta": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -3912,7 +3926,7 @@
   "quark": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -3925,7 +3939,7 @@
   "skyr": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -3939,12 +3953,12 @@
   "kefir": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
-    "migros",
     "lidlch",
+    "migros",
     "coop"
    ]
   },
@@ -3954,15 +3968,15 @@
   "emmental": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "migros",
     "denner",
+    "lidlch",
     "topcc",
     "coop",
-    "lidlch",
     "aldi",
-    "migros",
     "prodega"
    ]
   },
@@ -3980,22 +3994,22 @@
   "fonduta": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
     "migros",
     "lidlch",
     "denner",
-    "topcc",
     "coop",
-    "ottos"
+    "ottos",
+    "topcc"
    ]
   },
   "bufala": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -4016,11 +4030,11 @@
   "basmati": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "aldi",
+    "lidlch",
     "topcc",
     "migros",
     "coop"
@@ -4029,7 +4043,7 @@
   "risointegrale": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -4040,15 +4054,15 @@
   "quinoa": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "coop",
     "aldi",
     "migros",
     "topcc",
     "lidlch",
-    "denner",
-    "coop"
+    "denner"
    ]
   },
   "bulgur": {
@@ -4057,7 +4071,7 @@
   "orzo": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4068,16 +4082,17 @@
   },
   "farro": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "ottos",
-    "lidlch",
-    "coop",
     "topcc",
+    "denner",
     "migros",
-    "prodega"
+    "coop",
+    "prodega",
+    "lidlch"
    ]
   },
   "noodles": {
@@ -4098,20 +4113,20 @@
   "piadina": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
     "coop",
-    "lidlch",
+    "migros",
     "aldi",
-    "migros"
+    "lidlch"
    ]
   },
   "pangrattato": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4124,7 +4139,7 @@
   "farinaint": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4139,7 +4154,7 @@
   "muesli": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4163,28 +4178,29 @@
   },
   "burroarachidi": {
    "q": "negozio",
-   "n": 4,
-   "data": "2026-12-01",
+   "n": 5,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "aldi",
-    "topcc",
     "migros",
-    "coop"
+    "coop",
+    "topcc",
+    "prodega",
+    "aldi"
    ]
   },
   "lattemandorla": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
     "coop",
     "denner",
     "ottos",
-    "aldi",
     "migros",
+    "aldi",
     "topcc"
    ]
   },
@@ -4197,7 +4213,7 @@
   "succomela": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4209,23 +4225,22 @@
   },
   "curry": {
    "q": "negozio",
-   "n": 7,
-   "data": "2026-12-01",
+   "n": 6,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "migros",
-    "prodega",
-    "topcc",
-    "ottos",
     "coop",
+    "ottos",
     "lidlch",
+    "migros",
+    "topcc",
     "denner"
    ]
   },
   "paprika": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4240,7 +4255,7 @@
   "cannella": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -4256,14 +4271,14 @@
   "ketchup": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
     "topcc",
-    "ottos",
     "denner",
-    "aldi"
+    "aldi",
+    "ottos"
    ]
   },
   "salsasoia": {
@@ -4272,7 +4287,7 @@
   "brodoveg": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4298,7 +4313,7 @@
   "zuccherocanna": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4313,7 +4328,7 @@
   "tefreddo": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -4338,16 +4353,16 @@
   "capsule": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "prodega",
     "denner",
+    "lidlch",
+    "migros",
     "coop",
     "aldi",
-    "aligro",
-    "migros"
+    "aligro"
    ]
   },
   "cioccolatapolv": {
@@ -4380,22 +4395,22 @@
   "filettomanzo": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
     "aldi",
     "coop",
-    "topcc",
     "lidlch",
     "prodega",
+    "topcc",
     "migros"
    ]
   },
   "entrecote": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4410,7 +4425,7 @@
   "arrostovitello": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4420,12 +4435,12 @@
   "coniglio": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "migros",
     "denner",
     "topcc",
-    "migros",
     "prodega",
     "coop"
    ]
@@ -4436,14 +4451,14 @@
   "agnello": {
    "q": "negozio",
    "n": 8,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
-    "prodega",
     "coop",
-    "topcc",
+    "prodega",
     "ottos",
+    "topcc",
     "denner",
     "aldi",
     "lidlch"
@@ -4452,7 +4467,7 @@
   "bresaola": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "prodega",
@@ -4466,7 +4481,7 @@
   "mortadella": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -4480,13 +4495,13 @@
   "speck": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "prodega",
-    "denner",
     "coop",
+    "denner",
     "aldi",
     "lidlch"
    ]
@@ -4494,13 +4509,13 @@
   "salsicciagr": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "coop",
-    "lidlch",
     "aldi",
+    "lidlch",
     "topcc",
     "denner"
    ]
@@ -4508,7 +4523,7 @@
   "salmoneaff": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -4520,12 +4535,12 @@
   "gamberi": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
-    "migros",
     "coop",
+    "migros",
     "aldi",
     "denner",
     "prodega",
@@ -4535,7 +4550,7 @@
   "branzino": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4548,7 +4563,7 @@
   "cozze": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -4567,7 +4582,7 @@
   "parmigiano": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -4580,12 +4595,12 @@
   "gorgonzola": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "coop",
     "migros",
     "lidlch",
-    "coop",
     "topcc",
     "prodega"
    ]
@@ -4593,13 +4608,13 @@
   "brie": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
-    "topcc",
     "coop",
     "migros",
+    "topcc",
     "prodega"
    ]
   },
@@ -4615,26 +4630,25 @@
   },
   "mascarpone": {
    "q": "negozio",
-   "n": 5,
-   "data": "2026-12-01",
+   "n": 4,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "migros",
     "lidlch",
-    "coop",
     "topcc",
-    "aldi"
+    "migros",
+    "coop"
    ]
   },
   "pannamontare": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
-    "coop",
     "lidlch",
+    "coop",
     "migros",
     "denner"
    ]
@@ -4660,16 +4674,17 @@
   },
   "carnaroli": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "ottos",
-    "coop",
     "topcc",
-    "prodega",
-    "migros"
+    "denner",
+    "migros",
+    "coop",
+    "lidlch",
+    "prodega"
    ]
   },
   "lasagne": {
@@ -4690,7 +4705,7 @@
   "baguette": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4710,7 +4725,7 @@
   "lievito": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4722,7 +4737,7 @@
   "pomodorini": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4741,7 +4756,7 @@
   "asparagi": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4754,7 +4769,7 @@
   "radicchio": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -4764,7 +4779,7 @@
   "carciofi": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -4777,22 +4792,22 @@
   "avocado": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
-    "migros",
+    "lidlch",
     "denner",
+    "migros",
     "ottos",
     "topcc",
-    "aligro",
-    "lidlch"
+    "aligro"
    ]
   },
   "fruttibosco": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4806,8 +4821,8 @@
   },
   "ananas": {
    "q": "negozio",
-   "n": 8,
-   "data": "2026-12-01",
+   "n": 7,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "denner",
@@ -4816,20 +4831,19 @@
     "topcc",
     "aldi",
     "migros",
-    "coop",
     "lidlch"
    ]
   },
   "anguria": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aligro",
     "coop",
-    "prodega",
     "lidlch",
+    "prodega",
     "topcc",
     "migros"
    ]
@@ -4843,7 +4857,7 @@
   "senape": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4858,7 +4872,7 @@
   "patatine": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -4876,7 +4890,7 @@
   "balsamico": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -4890,11 +4904,11 @@
   "pinoli": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "aldi",
+    "lidlch",
     "migros",
     "coop",
     "topcc"
@@ -4906,22 +4920,22 @@
   "cacao": {
    "q": "negozio",
    "n": 7,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
     "aldi",
     "coop",
     "lidlch",
-    "denner",
     "topcc",
+    "denner",
     "prodega"
    ]
   },
   "fondente": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -4935,7 +4949,7 @@
   "vinobianco": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "topcc",
@@ -4948,7 +4962,7 @@
   "vinorosso": {
    "q": "negozio",
    "n": 4,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "lidlch",
@@ -4960,7 +4974,7 @@
   "prosecco": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
@@ -4973,11 +4987,11 @@
   "birra": {
    "q": "negozio",
    "n": 5,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "aldi",
     "lidlch",
+    "aldi",
     "migros",
     "topcc",
     "denner"
@@ -4991,12 +5005,13 @@
   },
   "acquagas": {
    "q": "negozio",
-   "n": 3,
-   "data": "2026-12-01",
+   "n": 4,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "aldi",
     "coop",
+    "migros",
     "topcc"
    ]
   },
@@ -5009,7 +5024,7 @@
   "carnesecca_gr": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "prodega",
@@ -5102,12 +5117,12 @@
   "treccia": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
+    "lidlch",
     "migros",
     "coop",
-    "lidlch",
     "topcc",
     "aldi",
     "denner"
@@ -5150,8 +5165,8 @@
   },
   "olive_verdi": {
    "q": "verificato",
-   "n": 4,
-   "data": "2026-11-23",
+   "n": 3,
+   "data": "2025-09-17",
    "fonte": "off-prices",
    "negozi": [
     "Coop",
@@ -5161,7 +5176,7 @@
   "sottaceti": {
    "q": "negozio",
    "n": 2,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "coop",
@@ -5170,16 +5185,14 @@
   },
   "mais_dolce2": {
    "q": "negozio",
-   "n": 6,
-   "data": "2026-12-01",
+   "n": 4,
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "ottos",
+    "migros",
     "lidlch",
     "coop",
-    "topcc",
-    "migros",
-    "prodega"
+    "denner"
    ]
   },
   "legumimisti": {
@@ -5240,7 +5253,7 @@
   "sorbetto": {
    "q": "negozio",
    "n": 3,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
     "migros",
@@ -5254,11 +5267,11 @@
   "energydrink": {
    "q": "negozio",
    "n": 6,
-   "data": "2026-12-01",
+   "data": "2026-12-08",
    "fonte": "skrimpers",
    "negozi": [
-    "lidlch",
     "aldi",
+    "lidlch",
     "migros",
     "topcc",
     "ottos",
@@ -5314,17 +5327,2956 @@
    "q": "riferimento"
   }
  },
- "prezziRiv": {},
+ "prezziRiv": {
+  "latte": {
+   "migros": 2.15,
+   "coop": 1.9,
+   "topcc": 1.55,
+   "lidlch": 1.5,
+   "aldi": 1.5,
+   "denner": 1.6
+  },
+  "pettopollo": {
+   "denner": 14.8,
+   "coop": 32,
+   "lidlch": 17.5,
+   "migros": 24.6,
+   "aldi": 20,
+   "prodega": 23.7,
+   "topcc": 26.9
+  },
+  "burro": {
+   "migros": 7,
+   "coop": 7.9,
+   "lidlch": 3.15,
+   "denner": 3.3,
+   "aldi": 2.7,
+   "ottos": 3.7,
+   "topcc": 3.4,
+   "prodega": 4.1
+  },
+  "pomodori": {
+   "aldi": 3.5,
+   "migros": 2.6,
+   "ottos": 7.5,
+   "coop": 5.5,
+   "denner": 3.8,
+   "lidlch": 3.8,
+   "topcc": 11.6
+  },
+  "mele": {
+   "coop": 3.2,
+   "denner": 2.8,
+   "lidlch": 2.8,
+   "topcc": 2.85,
+   "migros": 2.8
+  },
+  "tortillaschips": {
+   "migros": 4.8
+  },
+  "farina": {
+   "ottos": 3,
+   "topcc": 1.65,
+   "denner": 8.75,
+   "coop": 2,
+   "lidlch": 1.9,
+   "aldi": 2,
+   "migros": 2.65
+  },
+  "yogurtnat": {
+   "lidlch": 1.65,
+   "aldi": 1.3
+  },
+  "tomme": {
+   "migros": 7.5
+  },
+  "biscotti": {
+   "aldi": 10.9,
+   "coop": 10.3,
+   "lidlch": 5.3,
+   "topcc": 10.55,
+   "prodega": 7.4,
+   "migros": 10.2,
+   "denner": 8.5,
+   "ottos": 6.1
+  },
+  "tonno": {
+   "lidlch": 4,
+   "aldi": 3.75,
+   "coop": 7.6,
+   "migros": 10.85,
+   "topcc": 9.8,
+   "ottos": 18.8,
+   "denner": 3.7
+  },
+  "pane": {
+   "migros": 4.15,
+   "lidlch": 3,
+   "denner": 4.2,
+   "topcc": 8.25,
+   "coop": 4.45,
+   "aldi": 2.5,
+   "ottos": 4.65
+  },
+  "olio": {
+   "denner": 12.95,
+   "coop": 13.3,
+   "aldi": 5.3,
+   "ottos": 9.95,
+   "migros": 32.5,
+   "lidlch": 22.45
+  },
+  "frutta_secca_snack": {
+   "migros": 9.9
+  },
+  "tofu": {
+   "migros": 4.5,
+   "prodega": 4.2,
+   "ottos": 2.5,
+   "denner": 3.15,
+   "coop": 4.45,
+   "topcc": 6.95,
+   "lidlch": 5
+  },
+  "baguette": {
+   "migros": 1.9,
+   "topcc": 2.25,
+   "coop": 3.15,
+   "aldi": 1.45,
+   "denner": 4.7,
+   "lidlch": 1.5
+  },
+  "burrata": {
+   "migros": 4.1
+  },
+  "olive_verdi": {
+   "coop": 3.75
+  },
+  "avocado": {
+   "coop": 2.95,
+   "lidlch": 1.3,
+   "denner": 1.45,
+   "migros": 1.75,
+   "ottos": 1.5,
+   "topcc": 1.95,
+   "aligro": 3.95
+  },
+  "mozzarella": {
+   "aldi": 1.45,
+   "lidlch": 1.2,
+   "coop": 1.15,
+   "migros": 1.5,
+   "denner": 1.6
+  },
+  "caffe": {
+   "migros": 10.8,
+   "coop": 13,
+   "lidlch": 8.4
+  },
+  "burgerveg": {
+   "migros": 4.9
+  },
+  "pesto": {
+   "lidlch": 1.9,
+   "migros": 3.55,
+   "aldi": 2.5,
+   "denner": 3.65,
+   "topcc": 4.1,
+   "ottos": 3.9,
+   "coop": 3.9
+  },
+  "cioccolato": {
+   "lidlch": 1,
+   "aldi": 1.4,
+   "ottos": 0.9
+  },
+  "schublig": {
+   "denner": 9.45
+  },
+  "camembert": {
+   "lidlch": 1.85
+  },
+  "patate": {
+   "coop": 4.5,
+   "migros": 4.9,
+   "denner": 4.4,
+   "topcc": 5,
+   "prodega": 5.2,
+   "lidlch": 4.5
+  },
+  "carote": {
+   "aldi": 4.2,
+   "coop": 2.2,
+   "migros": 6.15,
+   "lidlch": 4.2,
+   "denner": 4.7,
+   "prodega": 5.8,
+   "topcc": 2.45
+  },
+  "cipolle": {
+   "topcc": 2.1,
+   "coop": 3.1,
+   "migros": 2.25,
+   "denner": 2.4,
+   "lidlch": 2.3,
+   "prodega": 5.15
+  },
+  "aglio": {
+   "lidlch": 1.25,
+   "aldi": 1.25,
+   "denner": 2.35,
+   "ottos": 1.3,
+   "coop": 1.3,
+   "topcc": 3.15,
+   "migros": 2.7
+  },
+  "zucchine": {
+   "coop": 4.9,
+   "topcc": 5.1,
+   "denner": 3.55,
+   "prodega": 8.85,
+   "migros": 1.95,
+   "lidlch": 4
+  },
+  "melanzane": {
+   "coop": 3,
+   "prodega": 7.1,
+   "topcc": 2.4,
+   "lidlch": 4.8,
+   "denner": 2.5,
+   "migros": 4.9
+  },
+  "peperoni": {
+   "coop": 5,
+   "migros": 5,
+   "denner": 3.3,
+   "aldi": 12.6,
+   "lidlch": 3.6,
+   "topcc": 6.75,
+   "prodega": 3.85
+  },
+  "insalata": {
+   "migros": 3.4,
+   "coop": 3.55,
+   "lidlch": 3.35,
+   "denner": 3,
+   "topcc": 5.5
+  },
+  "spinaci": {
+   "lidlch": 3.95,
+   "aldi": 5.3,
+   "denner": 4.2,
+   "migros": 7.9,
+   "coop": 4.55,
+   "topcc": 4.3
+  },
+  "broccoli": {
+   "coop": 2.75,
+   "lidlch": 3.05,
+   "aldi": 3.35,
+   "denner": 1.85,
+   "migros": 3.95,
+   "topcc": 2.8,
+   "prodega": 6.75
+  },
+  "cavolfiore": {
+   "coop": 4.6,
+   "aldi": 3.05,
+   "migros": 4.6,
+   "prodega": 7.3,
+   "lidlch": 3.15,
+   "denner": 2.8,
+   "topcc": 6.3
+  },
+  "verza": {
+   "topcc": 7.1,
+   "denner": 2.5,
+   "migros": 5,
+   "lidlch": 5.8,
+   "prodega": 7.1,
+   "coop": 4.15
+  },
+  "zucca": {
+   "prodega": 8.4,
+   "denner": 2.85,
+   "migros": 3.5,
+   "lidlch": 3.5,
+   "aldi": 7.85
+  },
+  "finocchi": {
+   "lidlch": 3.9,
+   "prodega": 5,
+   "denner": 2.5,
+   "topcc": 2.9,
+   "coop": 3.9,
+   "migros": 3.95
+  },
+  "porri": {
+   "lidlch": 8.45,
+   "prodega": 7.75,
+   "denner": 5,
+   "aldi": 8.45,
+   "ottos": 8.8,
+   "coop": 5,
+   "topcc": 4.6
+  },
+  "sedano": {
+   "migros": 4.15,
+   "coop": 2.95,
+   "topcc": 2.75,
+   "lidlch": 2.25,
+   "denner": 1.75,
+   "prodega": 5.2
+  },
+  "funghi": {
+   "migros": 2.05,
+   "aldi": 2.75,
+   "denner": 2.45,
+   "coop": 2.4,
+   "lidlch": 2.75,
+   "topcc": 2.7
+  },
+  "fagiolini": {
+   "aldi": 5,
+   "lidlch": 2.5,
+   "migros": 4.15,
+   "coop": 4,
+   "denner": 1.95,
+   "ottos": 7,
+   "topcc": 3.05
+  },
+  "piselli": {
+   "coop": 3.7,
+   "aldi": 3.55,
+   "migros": 4.6,
+   "topcc": 6.2,
+   "lidlch": 3.15,
+   "denner": 3.65
+  },
+  "minestrone": {
+   "migros": 8.6,
+   "coop": 8.8,
+   "aldi": 4,
+   "lidlch": 6.45,
+   "denner": 6.6,
+   "topcc": 6.95,
+   "prodega": 9.3
+  },
+  "pelati": {
+   "coop": 1.4,
+   "migros": 1.5
+  },
+  "passata": {
+   "coop": 3.9,
+   "ottos": 3.45,
+   "aldi": 2.9,
+   "migros": 2.5,
+   "topcc": 5.3
+  },
+  "banane": {
+   "topcc": 2.95,
+   "lidlch": 2.7,
+   "denner": 2.75,
+   "coop": 3.2,
+   "ottos": 7.9,
+   "aldi": 6.5,
+   "migros": 3.5,
+   "prodega": 7.6
+  },
+  "arance": {
+   "denner": 2.8,
+   "coop": 3.9,
+   "lidlch": 4.2,
+   "topcc": 4.3,
+   "prodega": 7.6,
+   "migros": 2.8
+  },
+  "mandarini": {
+   "coop": 3.9,
+   "denner": 2.3,
+   "lidlch": 3,
+   "migros": 4.2,
+   "topcc": 4.6,
+   "prodega": 6.05
+  },
+  "pere": {
+   "migros": 6,
+   "coop": 3.9,
+   "topcc": 7.8,
+   "denner": 2.95,
+   "prodega": 3.6,
+   "lidlch": 4
+  },
+  "pesche": {
+   "migros": 3.1,
+   "coop": 10.6,
+   "denner": 3,
+   "topcc": 7.1
+  },
+  "albicocche": {
+   "migros": 3.6,
+   "coop": 3.45,
+   "lidlch": 5,
+   "denner": 6.2,
+   "aldi": 3.85,
+   "ottos": 4.6,
+   "topcc": 4.2,
+   "prodega": 5.55
+  },
+  "fragole": {
+   "migros": 4.55,
+   "coop": 3.2,
+   "lidlch": 4.95,
+   "aldi": 5.25,
+   "denner": 4.95,
+   "topcc": 9.85,
+   "ottos": 3.8
+  },
+  "uva": {
+   "lidlch": 2.3,
+   "denner": 2.25,
+   "coop": 3.5,
+   "topcc": 3.75,
+   "ottos": 3.65,
+   "aldi": 1.3,
+   "migros": 2.5,
+   "prodega": 3.7
+  },
+  "kiwi": {
+   "migros": 6.1,
+   "lidlch": 6,
+   "coop": 9.9
+  },
+  "melone": {
+   "coop": 3,
+   "aligro": 5.9,
+   "lidlch": 2,
+   "topcc": 3.7,
+   "denner": 1.8,
+   "migros": 6.7,
+   "prodega": 3
+  },
+  "susine": {
+   "migros": 6.95,
+   "coop": 4.9,
+   "denner": 2.5,
+   "lidlch": 3.75,
+   "topcc": 9.05
+  },
+  "limoni": {
+   "migros": 2.5,
+   "denner": 1.2,
+   "coop": 1.95,
+   "aldi": 3.95,
+   "topcc": 0.9,
+   "prodega": 2.6,
+   "lidlch": 1.2
+  },
+  "cosciapollo": {
+   "denner": 5.9,
+   "migros": 14,
+   "coop": 15.5,
+   "aldi": 7,
+   "prodega": 15.85,
+   "topcc": 21.5
+  },
+  "macinato": {
+   "migros": 9,
+   "prodega": 7.25,
+   "lidlch": 9.9,
+   "coop": 9.5,
+   "aldi": 10,
+   "denner": 7.1,
+   "topcc": 17.25
+  },
+  "spezzatino": {
+   "denner": 9.95,
+   "migros": 18,
+   "prodega": 13.25,
+   "topcc": 12.2
+  },
+  "luganighetta": {
+   "migros": 7.5,
+   "prodega": 4.2,
+   "denner": 9.15,
+   "topcc": 6.95,
+   "coop": 7.6
+  },
+  "wurstel": {
+   "lidlch": 2.3,
+   "aldi": 2.35,
+   "coop": 4.75,
+   "topcc": 2.85,
+   "denner": 8.25,
+   "migros": 3.5
+  },
+  "proscrudo": {
+   "lidlch": 4.1,
+   "coop": 6.3,
+   "aldi": 2.95,
+   "migros": 3.85,
+   "prodega": 2.45,
+   "denner": 4.9,
+   "topcc": 6.1
+  },
+  "salame": {
+   "aldi": 2.7,
+   "coop": 5.1,
+   "migros": 7.4,
+   "denner": 6.2,
+   "ottos": 7,
+   "lidlch": 3.9,
+   "topcc": 7.4,
+   "prodega": 1.4
+  },
+  "salmone": {
+   "migros": 6.75,
+   "coop": 9,
+   "topcc": 9.75,
+   "denner": 6.35,
+   "lidlch": 7.15,
+   "prodega": 6.5,
+   "aldi": 4
+  },
+  "merluzzo": {
+   "prodega": 8.75,
+   "migros": 13.3
+  },
+  "bastoncini": {
+   "aldi": 3.65,
+   "lidlch": 4.15,
+   "migros": 4.35,
+   "coop": 10.3,
+   "topcc": 9.45,
+   "prodega": 3.85
+  },
+  "platessa": {
+   "coop": 16.2,
+   "migros": 10.95,
+   "denner": 9.5,
+   "prodega": 10.45
+  },
+  "lenticchie": {
+   "lidlch": 1.3,
+   "coop": 2.5,
+   "migros": 2.5,
+   "topcc": 2.9,
+   "aldi": 4,
+   "denner": 1.15,
+   "ottos": 4.6
+  },
+  "ceci": {
+   "migros": 2.2,
+   "coop": 1.95,
+   "topcc": 2.8,
+   "lidlch": 2,
+   "denner": 1.95,
+   "aldi": 2.85
+  },
+  "yogurtfru": {
+   "lidlch": 2.35,
+   "aldi": 2.2,
+   "migros": 3.1
+  },
+  "semiduro": {
+   "topcc": 8,
+   "lidlch": 9.7,
+   "coop": 4.45,
+   "denner": 9.3,
+   "migros": 8.2,
+   "prodega": 11.3
+  },
+  "ricotta": {
+   "lidlch": 2.75,
+   "coop": 1.25,
+   "migros": 3.5,
+   "topcc": 3,
+   "aldi": 3,
+   "denner": 2.5
+  },
+  "panna": {
+   "topcc": 3.9,
+   "lidlch": 1.7,
+   "denner": 1.3
+  },
+  "formaggino": {
+   "coop": 3.9,
+   "lidlch": 1.3,
+   "migros": 1.65,
+   "topcc": 2.5,
+   "denner": 3.5,
+   "aldi": 1.45,
+   "ottos": 3.55
+  },
+  "uova": {
+   "coop": 6.6,
+   "prodega": 5.9,
+   "topcc": 4.9,
+   "lidlch": 5.8,
+   "migros": 7.15,
+   "aldi": 8.75,
+   "denner": 5.85,
+   "aligro": 4.85
+  },
+  "riso": {
+   "lidlch": 2.9,
+   "aldi": 6.1,
+   "denner": 8,
+   "coop": 6.9,
+   "topcc": 3.7,
+   "migros": 5.9,
+   "ottos": 3.5
+  },
+  "paneint": {
+   "topcc": 4,
+   "migros": 3,
+   "aldi": 1.8,
+   "coop": 4.4,
+   "lidlch": 1.8
+  },
+  "polenta": {
+   "coop": 1.55,
+   "topcc": 4.6,
+   "migros": 2.9
+  },
+  "couscous": {
+   "lidlch": 1.45,
+   "topcc": 1.85,
+   "coop": 3.5,
+   "migros": 3.5,
+   "aldi": 4,
+   "denner": 1.85
+  },
+  "gnocchi": {
+   "lidlch": 1.4,
+   "coop": 4.9,
+   "migros": 3.4,
+   "aldi": 4.3,
+   "topcc": 2.9,
+   "prodega": 6.5
+  },
+  "gallette": {
+   "denner": 3.9,
+   "coop": 2.4,
+   "aldi": 2.25,
+   "topcc": 4.05,
+   "migros": 4
+  },
+  "latteveg": {
+   "coop": 2.6,
+   "topcc": 2.95,
+   "migros": 2.95,
+   "denner": 1.6,
+   "lidlch": 2
+  },
+  "avena": {
+   "lidlch": 1.1,
+   "migros": 1.2,
+   "denner": 6,
+   "topcc": 4.6,
+   "aldi": 5.15,
+   "coop": 3.1,
+   "ottos": 5.5
+  },
+  "cornflakes": {
+   "migros": 3.85,
+   "coop": 3.85,
+   "aldi": 1.35,
+   "topcc": 4
+  },
+  "fettebis": {
+   "coop": 4.25,
+   "migros": 4.8,
+   "topcc": 4.9,
+   "aldi": 1.2
+  },
+  "oliosem": {
+   "topcc": 5,
+   "denner": 7.9,
+   "lidlch": 4,
+   "coop": 6.25,
+   "migros": 5.4,
+   "aldi": 4
+  },
+  "aceto": {
+   "denner": 5.1,
+   "migros": 1.4,
+   "lidlch": 5.2,
+   "aldi": 1
+  },
+  "zucchero": {
+   "migros": 5.6,
+   "topcc": 3.1,
+   "lidlch": 5.6,
+   "aldi": 3.15,
+   "coop": 3.8
+  },
+  "spezie": {
+   "lidlch": 1.05,
+   "migros": 2.3,
+   "topcc": 1.2
+  },
+  "dado": {
+   "aldi": 0.9,
+   "lidlch": 1,
+   "migros": 1.8,
+   "coop": 1.4,
+   "ottos": 5.3,
+   "topcc": 4.3,
+   "denner": 4.6
+  },
+  "marmellata": {
+   "lidlch": 1.9,
+   "migros": 2.45,
+   "aldi": 2.65,
+   "coop": 5.9,
+   "topcc": 3.35
+  },
+  "miele": {
+   "denner": 5,
+   "lidlch": 4,
+   "migros": 11,
+   "coop": 9.65,
+   "topcc": 11.35,
+   "aldi": 5.15,
+   "ottos": 12.4
+  },
+  "maionese": {
+   "aldi": 1.9,
+   "lidlch": 1.9,
+   "migros": 1.9,
+   "coop": 2.25,
+   "topcc": 3.75,
+   "ottos": 2.95
+  },
+  "te": {
+   "aldi": 1.25,
+   "denner": 1.9,
+   "aligro": 2.9,
+   "migros": 1.4,
+   "topcc": 3.35,
+   "coop": 1.4
+  },
+  "noci": {
+   "lidlch": 3,
+   "coop": 2,
+   "aldi": 2.8,
+   "migros": 3.6,
+   "prodega": 6.05
+  },
+  "mandorle": {
+   "aldi": 2.85,
+   "migros": 4.4,
+   "topcc": 4.9,
+   "denner": 3,
+   "lidlch": 2.95,
+   "coop": 2.95,
+   "ottos": 7.95
+  },
+  "acqua": {
+   "aldi": 3.85,
+   "lidlch": 4.15,
+   "denner": 3.35,
+   "topcc": 4.95,
+   "coop": 5.2,
+   "migros": 8.55
+  },
+  "succo": {
+   "migros": 2.4,
+   "lidlch": 2,
+   "topcc": 4.85,
+   "denner": 2.2,
+   "aldi": 2.45,
+   "coop": 4.3
+  },
+  "sciroppo": {
+   "migros": 3.35,
+   "lidlch": 2.25,
+   "topcc": 3.9,
+   "aldi": 5.6,
+   "coop": 2.25
+  },
+  "cartacucina": {
+   "ottos": 6.95,
+   "migros": 3.95,
+   "aligro": 10.9
+  },
+  "saponemani": {
+   "prodega": 5.25,
+   "migros": 1.3
+  },
+  "spazzolino": {
+   "migros": 2.95,
+   "ottos": 1.5,
+   "topcc": 4.5,
+   "aldi": 1.65,
+   "coop": 2.95,
+   "prodega": 4.75,
+   "aligro": 1.25
+  },
+  "rasoi": {
+   "migros": 12.5,
+   "coop": 13.95,
+   "topcc": 3.95
+  },
+  "carnesecca_gr": {
+   "prodega": 7.05,
+   "coop": 11,
+   "lidlch": 8.45,
+   "migros": 11.2,
+   "aldi": 11.25,
+   "topcc": 7.55
+  },
+  "treccia": {
+   "lidlch": 3.3,
+   "migros": 2.9,
+   "coop": 3.3,
+   "topcc": 4.9,
+   "aldi": 2.9,
+   "denner": 2.95
+  },
+  "sottaceti": {
+   "coop": 5.45,
+   "migros": 5.25
+  },
+  "mais_dolce2": {
+   "migros": 2.35,
+   "lidlch": 1.7,
+   "coop": 4.25,
+   "denner": 2.3
+  },
+  "sorbetto": {
+   "migros": 8.85,
+   "coop": 7.5,
+   "topcc": 3.45
+  },
+  "energydrink": {
+   "aldi": 2.4,
+   "lidlch": 5.05,
+   "migros": 4.55,
+   "topcc": 8.35,
+   "ottos": 3,
+   "denner": 6
+  },
+  "orata": {
+   "coop": 16.7,
+   "topcc": 7.2,
+   "denner": 7.15,
+   "aldi": 10.75,
+   "lidlch": 19.45
+  },
+  "gamberetti": {
+   "lidlch": 6.95,
+   "migros": 9,
+   "coop": 8.95,
+   "aldi": 7.7,
+   "denner": 7.5,
+   "prodega": 4.35,
+   "topcc": 9.8
+  },
+  "pollo_intero": {
+   "migros": 13.8,
+   "coop": 23.4
+  },
+  "fesa_tacchino": {
+   "coop": 5.1,
+   "migros": 3.9,
+   "aldi": 5.6,
+   "topcc": 3.25,
+   "lidlch": 5.75,
+   "prodega": 7.75
+  },
+  "uova_bio": {
+   "coop": 5.95,
+   "prodega": 6.2,
+   "topcc": 4.95
+  },
+  "insalata_iceberg": {
+   "ottos": 5,
+   "coop": 3.3,
+   "topcc": 3.15,
+   "denner": 2,
+   "prodega": 4.15,
+   "migros": 2.25,
+   "lidlch": 2.6
+  },
+  "misticanza": {
+   "coop": 1.7,
+   "migros": 2.3,
+   "ottos": 1.2,
+   "topcc": 1.75
+  },
+  "pomodoro_ramo": {
+   "denner": 5,
+   "coop": 6.6,
+   "migros": 5,
+   "lidlch": 7.5,
+   "topcc": 7.15,
+   "prodega": 12.5
+  },
+  "mele_bio": {
+   "lidlch": 4.8,
+   "coop": 5.9
+  },
+  "arance_succo": {
+   "lidlch": 6.3,
+   "topcc": 7.45,
+   "migros": 4.75
+  },
+  "marmellata_bio": {
+   "lidlch": 2.25,
+   "aldi": 1.85,
+   "coop": 3.9
+  },
+  "olio_extra_bio": {
+   "migros": 19.95,
+   "topcc": 13.15,
+   "lidlch": 15,
+   "aldi": 9.95,
+   "coop": 17.95
+  },
+  "brodo_veg_bio": {
+   "coop": 3.7,
+   "denner": 4.6
+  },
+  "tisane": {
+   "denner": 1.9,
+   "coop": 3,
+   "migros": 4.15,
+   "topcc": 1.85,
+   "prodega": 5.75,
+   "aligro": 2.6
+  },
+  "succo_ace": {
+   "migros": 1.6,
+   "lidlch": 2.25,
+   "aldi": 1.6,
+   "coop": 1.85
+  },
+  "lupini": {
+   "migros": 2.15,
+   "coop": 5.2
+  },
+  "salmerino": {
+   "migros": 27.8,
+   "prodega": 11.9
+  },
+  "capesante": {
+   "coop": 11.65,
+   "prodega": 8.3
+  },
+  "astice": {
+   "lidlch": 10.3,
+   "coop": 22.5,
+   "migros": 29.95
+  },
+  "gelatina": {
+   "topcc": 3.95,
+   "lidlch": 3.25,
+   "migros": 4,
+   "aldi": 3.4
+  },
+  "nori": {
+   "migros": 6.25,
+   "coop": 10.85,
+   "topcc": 5
+  },
+  "sesamo": {
+   "denner": 3.2,
+   "coop": 1.75,
+   "topcc": 4.8,
+   "migros": 2.2,
+   "aldi": 1.5
+  },
+  "miso": {
+   "topcc": 9,
+   "coop": 6.4,
+   "migros": 4.35
+  },
+  "nachos": {
+   "ottos": 1.5,
+   "aldi": 1.1,
+   "lidlch": 1.1,
+   "coop": 4.3,
+   "topcc": 1.85,
+   "migros": 5.6
+  },
+  "fagiolineri": {
+   "coop": 4.7,
+   "migros": 3.35
+  },
+  "lime": {
+   "prodega": 4.75,
+   "topcc": 5.7,
+   "migros": 5.1
+  },
+  "cumino": {
+   "aldi": 1,
+   "coop": 3.05,
+   "migros": 2.8,
+   "topcc": 2.65
+  },
+  "lattecocco": {
+   "denner": 2.4,
+   "migros": 3.9
+  },
+  "naan": {
+   "coop": 6.7,
+   "migros": 5.1
+  },
+  "lenticchierosse": {
+   "aldi": 4,
+   "denner": 2.15,
+   "migros": 2.8,
+   "topcc": 3,
+   "coop": 5.85
+  },
+  "hummus": {
+   "aldi": 3.5,
+   "lidlch": 1.9,
+   "migros": 2.95,
+   "coop": 4.5,
+   "topcc": 4.95,
+   "denner": 1.75
+  },
+  "pita": {
+   "migros": 2.35,
+   "coop": 1.85,
+   "topcc": 5.85,
+   "denner": 2.55,
+   "aldi": 1.65,
+   "lidlch": 2.5,
+   "ottos": 2.8
+  },
+  "tzatziki": {
+   "migros": 4.95,
+   "coop": 5.5
+  },
+  "arachidi": {
+   "topcc": 2.05,
+   "lidlch": 1.75,
+   "aldi": 1.95,
+   "migros": 2.2,
+   "coop": 1.95,
+   "ottos": 2.15,
+   "denner": 1.15
+  },
+  "anatralaccata": {
+   "migros": 11.65,
+   "ottos": 29.15,
+   "coop": 24.4,
+   "lidlch": 7.9,
+   "denner": 19
+  },
+  "tempeh": {
+   "migros": 4.95,
+   "coop": 4.95,
+   "prodega": 4
+  },
+  "seitan": {
+   "ottos": 3.15,
+   "prodega": 4,
+   "topcc": 8.7,
+   "migros": 4.9,
+   "coop": 2.85,
+   "lidlch": 8.95
+  },
+  "lievitoalim": {
+   "coop": 7.95,
+   "migros": 6
+  },
+  "semichia": {
+   "coop": 2.3,
+   "denner": 1.75,
+   "migros": 2.2,
+   "lidlch": 1.75,
+   "aldi": 1.75,
+   "topcc": 3.5
+  },
+  "farina00": {
+   "lidlch": 1.9,
+   "topcc": 1.4,
+   "aldi": 1.3,
+   "migros": 2.6,
+   "coop": 2.5,
+   "denner": 2.5
+  },
+  "origanosecco": {
+   "lidlch": 0.8,
+   "coop": 2.4,
+   "migros": 3.5,
+   "aldi": 0.8,
+   "topcc": 1.75
+  },
+  "burroghee": {
+   "coop": 13.85,
+   "migros": 13.8
+  },
+  "pancarre": {
+   "migros": 4.3,
+   "aldi": 1.35
+  },
+  "ghiaccio": {
+   "migros": 3.9,
+   "topcc": 3.95
+  },
+  "barbabietola": {
+   "aldi": 4.15,
+   "lidlch": 2,
+   "denner": 2.25,
+   "coop": 3,
+   "migros": 4.35,
+   "topcc": 2.3,
+   "prodega": 3.85
+  },
+  "indivia": {
+   "lidlch": 2,
+   "coop": 4.5,
+   "migros": 6.35,
+   "denner": 2.85,
+   "prodega": 4.9
+  },
+  "mirtilli": {
+   "coop": 3.95,
+   "lidlch": 3.95,
+   "aldi": 2.65,
+   "denner": 3.95,
+   "topcc": 2.8,
+   "migros": 3.3,
+   "prodega": 12.45
+  },
+  "lamponi": {
+   "topcc": 2.85,
+   "aldi": 2.65,
+   "denner": 7.7,
+   "lidlch": 4.95,
+   "coop": 3.7,
+   "migros": 3.9
+  },
+  "frutasecmix": {
+   "aldi": 2.2,
+   "lidlch": 2.2,
+   "topcc": 9.4,
+   "migros": 5.05,
+   "denner": 4.45,
+   "ottos": 4.3,
+   "coop": 7.7
+  },
+  "galletto": {
+   "migros": 25.45,
+   "coop": 27.55,
+   "topcc": 28.75
+  },
+  "tacchinofette": {
+   "migros": 17.7,
+   "denner": 9.5,
+   "topcc": 13.45
+  },
+  "bollito": {
+   "migros": 34,
+   "coop": 28,
+   "prodega": 37,
+   "aldi": 21.9,
+   "topcc": 22.4
+  },
+  "salamella": {
+   "migros": 12.5,
+   "aldi": 15.55,
+   "topcc": 11.15,
+   "prodega": 5.85,
+   "lidlch": 17.75,
+   "coop": 10
+  },
+  "gamberoni": {
+   "aldi": 10.3,
+   "lidlch": 6.45,
+   "migros": 8.45,
+   "coop": 19.9,
+   "prodega": 7.15
+  },
+  "salmonebio": {
+   "coop": 17.1,
+   "prodega": 10.25,
+   "lidlch": 11.35,
+   "aldi": 9.35
+  },
+  "senapedijon": {
+   "migros": 3.1,
+   "coop": 4.5,
+   "topcc": 3.15
+  },
+  "oliolino": {
+   "migros": 9.5,
+   "coop": 7.9,
+   "topcc": 8.25
+  },
+  "sidro": {
+   "migros": 4.2,
+   "topcc": 12.3,
+   "aldi": 4.35,
+   "lidlch": 4.3
+  },
+  "ossobuco": {
+   "coop": 52.4,
+   "topcc": 35.5
+  },
+  "capriolo": {
+   "denner": 17.5,
+   "prodega": 13.4,
+   "topcc": 18.5,
+   "coop": 14.2,
+   "migros": 29.5
+  },
+  "trippa": {
+   "migros": 8.5,
+   "prodega": 5.75,
+   "coop": 8.75
+  },
+  "cicoria": {
+   "migros": 5.7,
+   "denner": 5.65,
+   "coop": 1.2,
+   "topcc": 4.1,
+   "ottos": 4.45,
+   "aldi": 5.85,
+   "lidlch": 2.4
+  },
+  "castagne": {
+   "migros": 11.65,
+   "coop": 11.9,
+   "aldi": 17.5,
+   "topcc": 13,
+   "lidlch": 7.95
+  },
+  "paneseg": {
+   "coop": 2.7,
+   "migros": 5.7
+  },
+  "cetrioli": {
+   "denner": 3.8,
+   "migros": 5.5,
+   "ottos": 5.25,
+   "prodega": 4,
+   "aldi": 2.3,
+   "lidlch": 2.4,
+   "coop": 5.6,
+   "topcc": 5.15
+  },
+  "cavolini": {
+   "aldi": 2.5,
+   "coop": 3.5,
+   "migros": 3.3,
+   "lidlch": 3.5,
+   "denner": 3.5,
+   "topcc": 3.8,
+   "prodega": 10.9
+  },
+  "ravanelli": {
+   "coop": 2.95,
+   "migros": 4.8
+  },
+  "songino": {
+   "lidlch": 3.95,
+   "migros": 6.25,
+   "denner": 3.75,
+   "topcc": 5.4,
+   "coop": 4.95,
+   "prodega": 5.8
+  },
+  "sedanorapa": {
+   "coop": 4.7,
+   "lidlch": 2.8,
+   "denner": 2.8,
+   "migros": 4.75,
+   "prodega": 5.55
+  },
+  "mais": {
+   "migros": 1.55,
+   "lidlch": 1.1,
+   "denner": 1.55,
+   "coop": 2.8
+  },
+  "pomodorisecchi": {
+   "aldi": 2.65,
+   "coop": 5.9,
+   "migros": 5.9,
+   "topcc": 3.75
+  },
+  "edamame": {
+   "coop": 5.7,
+   "migros": 5.7,
+   "topcc": 3.3,
+   "lidlch": 3,
+   "aldi": 2.95,
+   "prodega": 4.2
+  },
+  "zenzero": {
+   "migros": 1.1,
+   "coop": 1.05,
+   "lidlch": 3.85,
+   "ottos": 0.9,
+   "denner": 0.8,
+   "topcc": 2.4,
+   "aldi": 2.4
+  },
+  "prezzemolo": {
+   "coop": 1.45,
+   "migros": 3.7
+  },
+  "scalogno": {
+   "coop": 3.9,
+   "lidlch": 1.15,
+   "migros": 3.35,
+   "prodega": 5.2
+  },
+  "ciliegie": {
+   "denner": 3.95,
+   "topcc": 7.65,
+   "migros": 5,
+   "lidlch": 3.25,
+   "coop": 7.5,
+   "aldi": 5.25
+  },
+  "fichi": {
+   "coop": 7,
+   "lidlch": 7.5,
+   "aldi": 5.25,
+   "migros": 5.55,
+   "topcc": 7.35,
+   "denner": 5.5
+  },
+  "cachi": {
+   "migros": 3.95,
+   "lidlch": 5,
+   "denner": 2.5,
+   "coop": 7.7
+  },
+  "melagrana": {
+   "coop": 2.95,
+   "migros": 2.95,
+   "topcc": 3.9,
+   "denner": 1.5
+  },
+  "datteri": {
+   "lidlch": 3.45,
+   "denner": 2.95,
+   "coop": 4.95,
+   "migros": 3.7,
+   "aldi": 3.15,
+   "topcc": 3.6,
+   "prodega": 2.95
+  },
+  "uvetta": {
+   "coop": 1.95,
+   "lidlch": 1,
+   "migros": 1.9,
+   "aldi": 1,
+   "topcc": 2.9
+  },
+  "tacchino": {
+   "prodega": 19.5,
+   "migros": 16.65,
+   "topcc": 19.35,
+   "denner": 15,
+   "aldi": 15,
+   "coop": 32.7,
+   "lidlch": 27.45
+  },
+  "macinatopollo": {
+   "migros": 9.5,
+   "coop": 14.75
+  },
+  "lonza": {
+   "migros": 15.5,
+   "denner": 31.9,
+   "coop": 28.4,
+   "topcc": 16.9,
+   "aldi": 20,
+   "prodega": 24.75,
+   "lidlch": 20
+  },
+  "pancetta": {
+   "migros": 4.05,
+   "coop": 5.15,
+   "lidlch": 4.05,
+   "denner": 4.15,
+   "prodega": 1.9,
+   "aldi": 1.8
+  },
+  "cervo": {
+   "migros": 21.75,
+   "denner": 29.8,
+   "coop": 16.5,
+   "aldi": 17.5,
+   "prodega": 21.5
+  },
+  "trota": {
+   "migros": 11.8,
+   "coop": 14.4,
+   "lidlch": 11.8,
+   "topcc": 15.55,
+   "denner": 5.55,
+   "prodega": 8.4
+  },
+  "sgombro": {
+   "migros": 9.8,
+   "coop": 8.3,
+   "prodega": 9.8
+  },
+  "sardine": {
+   "coop": 2.95,
+   "migros": 3.2,
+   "aldi": 3.7,
+   "denner": 2.4
+  },
+  "acciughe": {
+   "coop": 2.15,
+   "topcc": 1.9,
+   "ottos": 5.25,
+   "prodega": 1.85,
+   "lidlch": 1.05,
+   "migros": 2.5,
+   "aldi": 1.05
+  },
+  "feta": {
+   "coop": 4.4,
+   "lidlch": 2.95,
+   "migros": 3.75,
+   "topcc": 3,
+   "aldi": 2.6,
+   "prodega": 2.5
+  },
+  "quark": {
+   "migros": 1.3,
+   "coop": 1.25,
+   "topcc": 1.9,
+   "lidlch": 1.3,
+   "aldi": 1.45
+  },
+  "skyr": {
+   "aldi": 2.95,
+   "lidlch": 2.55,
+   "coop": 5.25,
+   "migros": 4.75,
+   "denner": 3.4,
+   "topcc": 5.15
+  },
+  "kefir": {
+   "topcc": 2.95,
+   "lidlch": 3.4,
+   "migros": 4.15,
+   "coop": 3.55
+  },
+  "emmental": {
+   "migros": 6.15,
+   "denner": 4.75,
+   "lidlch": 5.35,
+   "topcc": 5.7,
+   "coop": 6.7,
+   "aldi": 5.05,
+   "prodega": 8.9
+  },
+  "fonduta": {
+   "aldi": 11.5,
+   "migros": 10.5,
+   "lidlch": 16,
+   "denner": 21.9,
+   "coop": 19.9,
+   "ottos": 9.9,
+   "topcc": 9.95
+  },
+  "bufala": {
+   "lidlch": 2.25,
+   "topcc": 2.95,
+   "migros": 6.1,
+   "coop": 3.95
+  },
+  "basmati": {
+   "aldi": 4,
+   "lidlch": 4,
+   "topcc": 4.5,
+   "migros": 6.4,
+   "coop": 5.5
+  },
+  "risointegrale": {
+   "lidlch": 2.9,
+   "coop": 5,
+   "migros": 8.4
+  },
+  "quinoa": {
+   "coop": 7.5,
+   "aldi": 5.8,
+   "migros": 4.45,
+   "topcc": 7.5,
+   "lidlch": 4.45,
+   "denner": 4.45
+  },
+  "orzo": {
+   "migros": 2.7,
+   "lidlch": 2.2,
+   "topcc": 1.95,
+   "coop": 3.8
+  },
+  "farro": {
+   "ottos": 6.25,
+   "topcc": 3.95,
+   "denner": 1.4,
+   "migros": 9.75,
+   "coop": 4.55,
+   "prodega": 5.2,
+   "lidlch": 3.25
+  },
+  "piadina": {
+   "topcc": 5.35,
+   "coop": 5.3,
+   "migros": 3.15,
+   "aldi": 4.3,
+   "lidlch": 4.3
+  },
+  "pangrattato": {
+   "migros": 2,
+   "coop": 2.15,
+   "lidlch": 1,
+   "topcc": 3.95,
+   "aldi": 1
+  },
+  "farinaint": {
+   "migros": 3.6,
+   "aldi": 2,
+   "coop": 3.15,
+   "prodega": 2.95
+  },
+  "muesli": {
+   "migros": 4,
+   "topcc": 5.2,
+   "aldi": 3.65,
+   "coop": 4.4,
+   "denner": 3.5,
+   "lidlch": 5.25,
+   "ottos": 5.5
+  },
+  "burroarachidi": {
+   "migros": 3,
+   "coop": 6.15,
+   "topcc": 4.3,
+   "prodega": 5.1,
+   "aldi": 3.65
+  },
+  "lattemandorla": {
+   "lidlch": 1.6,
+   "coop": 3.3,
+   "denner": 3.9,
+   "ottos": 2.95,
+   "migros": 3.3,
+   "aldi": 3.9,
+   "topcc": 3.2
+  },
+  "succomela": {
+   "migros": 2.6,
+   "topcc": 4.8,
+   "lidlch": 1.95,
+   "coop": 2.1,
+   "aldi": 1.2
+  },
+  "curry": {
+   "coop": 1.1,
+   "ottos": 1,
+   "lidlch": 0.7,
+   "migros": 1.6,
+   "topcc": 2.8,
+   "denner": 0.7
+  },
+  "paprika": {
+   "migros": 1.1,
+   "topcc": 1.05,
+   "coop": 1.35,
+   "ottos": 0.6,
+   "aldi": 0.65,
+   "denner": 0.95,
+   "lidlch": 0.65
+  },
+  "cannella": {
+   "lidlch": 1.1,
+   "ottos": 0.8,
+   "coop": 1.85,
+   "prodega": 1.2,
+   "denner": 1.45
+  },
+  "ketchup": {
+   "coop": 2.3,
+   "topcc": 3.3,
+   "denner": 2.7,
+   "aldi": 5.15,
+   "ottos": 2.15
+  },
+  "brodoveg": {
+   "migros": 3.3,
+   "coop": 5.5,
+   "lidlch": 6.8,
+   "denner": 4.6,
+   "topcc": 4.05,
+   "ottos": 4.5
+  },
+  "zuccherocanna": {
+   "migros": 4.7,
+   "prodega": 3.55,
+   "coop": 5.3,
+   "aldi": 3.3
+  },
+  "tefreddo": {
+   "aldi": 8.1,
+   "lidlch": 8,
+   "migros": 13.7,
+   "topcc": 10.45,
+   "coop": 8
+  },
+  "capsule": {
+   "prodega": 4.85,
+   "denner": 24.95,
+   "lidlch": 9.9,
+   "migros": 4.35,
+   "coop": 22.8,
+   "aldi": 9.15,
+   "aligro": 19.85
+  },
+  "filettomanzo": {
+   "denner": 69.5,
+   "aldi": 64.9,
+   "coop": 69.4,
+   "lidlch": 36.05,
+   "prodega": 55.85,
+   "topcc": 89.9,
+   "migros": 18
+  },
+  "entrecote": {
+   "migros": 29.5,
+   "coop": 37.5,
+   "aldi": 33.6,
+   "topcc": 42.4,
+   "denner": 31.9,
+   "prodega": 23.4,
+   "lidlch": 19.95
+  },
+  "arrostovitello": {
+   "migros": 51,
+   "coop": 59.5
+  },
+  "coniglio": {
+   "migros": 14.55,
+   "denner": 14.9,
+   "topcc": 23.9,
+   "prodega": 21.15,
+   "coop": 32.5
+  },
+  "agnello": {
+   "migros": 35,
+   "coop": 46,
+   "prodega": 26.95,
+   "ottos": 39,
+   "topcc": 34.9,
+   "denner": 29.5,
+   "aldi": 17.5,
+   "lidlch": 15.25
+  },
+  "bresaola": {
+   "prodega": 7.05,
+   "coop": 11,
+   "lidlch": 8.45,
+   "migros": 11.2,
+   "aldi": 11.25,
+   "topcc": 7.55
+  },
+  "mortadella": {
+   "topcc": 5.5,
+   "coop": 6.55,
+   "lidlch": 5,
+   "denner": 3.7,
+   "migros": 4.2,
+   "prodega": 5.45
+  },
+  "speck": {
+   "migros": 2.35,
+   "prodega": 2.15,
+   "coop": 6.65,
+   "denner": 2.85,
+   "aldi": 3.8,
+   "lidlch": 2.95
+  },
+  "salsicciagr": {
+   "migros": 11.25,
+   "coop": 5.65,
+   "aldi": 5.6,
+   "lidlch": 5.55,
+   "topcc": 9.25,
+   "denner": 16.55
+  },
+  "salmoneaff": {
+   "lidlch": 9,
+   "denner": 7.2,
+   "aldi": 4.95,
+   "migros": 13.75
+  },
+  "gamberi": {
+   "lidlch": 9.25,
+   "coop": 15.7,
+   "migros": 11.8,
+   "aldi": 10.3,
+   "denner": 10,
+   "prodega": 5.8,
+   "topcc": 13.05
+  },
+  "branzino": {
+   "migros": 22.4,
+   "coop": 21.6,
+   "topcc": 27.25,
+   "denner": 8.95,
+   "prodega": 17.65
+  },
+  "cozze": {
+   "lidlch": 11.4,
+   "coop": 12.5,
+   "topcc": 10.5,
+   "prodega": 17.8,
+   "migros": 11.9
+  },
+  "parmigiano": {
+   "coop": 7.9,
+   "ottos": 6.6,
+   "migros": 7.45,
+   "denner": 2.1,
+   "topcc": 5.4
+  },
+  "gorgonzola": {
+   "coop": 4.95,
+   "migros": 5.2,
+   "lidlch": 2.65,
+   "topcc": 2.9,
+   "prodega": 5.2
+  },
+  "brie": {
+   "lidlch": 1.8,
+   "coop": 7.25,
+   "migros": 5.9,
+   "topcc": 3.8,
+   "prodega": 3.35
+  },
+  "mascarpone": {
+   "lidlch": 1.35,
+   "topcc": 3,
+   "migros": 3.8,
+   "coop": 4.25
+  },
+  "pannamontare": {
+   "topcc": 2.95,
+   "lidlch": 2.15,
+   "coop": 2.95,
+   "migros": 2.95,
+   "denner": 1.35
+  },
+  "carnaroli": {
+   "ottos": 12.5,
+   "topcc": 7.9,
+   "denner": 2.75,
+   "migros": 5.55,
+   "coop": 9.1,
+   "lidlch": 6.45,
+   "prodega": 7.9
+  },
+  "lievito": {
+   "migros": 0.9,
+   "coop": 3.2,
+   "topcc": 0.7,
+   "lidlch": 0.9
+  },
+  "pomodorini": {
+   "migros": 5.85,
+   "denner": 6.6,
+   "lidlch": 2.6,
+   "coop": 5.65,
+   "prodega": 6.25
+  },
+  "asparagi": {
+   "migros": 5.7,
+   "coop": 10.5
+  },
+  "radicchio": {
+   "coop": 6.95,
+   "topcc": 1.65
+  },
+  "carciofi": {
+   "topcc": 10,
+   "aldi": 7.3,
+   "denner": 6.6,
+   "lidlch": 8,
+   "migros": 9
+  },
+  "fruttibosco": {
+   "migros": 7.35,
+   "topcc": 3.45,
+   "aldi": 2.65,
+   "lidlch": 5.6,
+   "ottos": 1.8,
+   "denner": 3.95,
+   "coop": 5
+  },
+  "ananas": {
+   "denner": 2,
+   "aligro": 7.5,
+   "prodega": 9.5,
+   "topcc": 2.7,
+   "aldi": 2.45,
+   "migros": 1.6,
+   "lidlch": 2.45
+  },
+  "anguria": {
+   "aligro": 5.9,
+   "coop": 3,
+   "lidlch": 2,
+   "prodega": 11.45,
+   "topcc": 13.5,
+   "migros": 6.7
+  },
+  "senape": {
+   "migros": 2.35,
+   "topcc": 2.8,
+   "coop": 3.6,
+   "ottos": 1.85,
+   "denner": 2.5,
+   "lidlch": 1.6,
+   "aldi": 1.45
+  },
+  "patatine": {
+   "aldi": 3.3,
+   "lidlch": 2.65,
+   "ottos": 7.5,
+   "coop": 4.9,
+   "migros": 4.4,
+   "topcc": 3.5,
+   "denner": 6
+  },
+  "balsamico": {
+   "migros": 2.9,
+   "aldi": 1.7,
+   "lidlch": 3.4,
+   "denner": 1.5,
+   "topcc": 2.75,
+   "coop": 3
+  },
+  "pinoli": {
+   "aldi": 3.9,
+   "lidlch": 6,
+   "migros": 8.45,
+   "coop": 8.5,
+   "topcc": 9.95
+  },
+  "cacao": {
+   "migros": 6.9,
+   "aldi": 3.05,
+   "coop": 6,
+   "lidlch": 5.75,
+   "topcc": 8.15,
+   "denner": 3.1,
+   "prodega": 5.35
+  },
+  "fondente": {
+   "lidlch": 1.6,
+   "migros": 2.25,
+   "coop": 3.2
+  },
+  "vinobianco": {
+   "topcc": 8.95,
+   "aldi": 8,
+   "lidlch": 6.95,
+   "migros": 3.9,
+   "coop": 14.85
+  },
+  "vinorosso": {
+   "lidlch": 6.95,
+   "topcc": 10.5,
+   "coop": 8.25,
+   "migros": 6.95
+  },
+  "prosecco": {
+   "aldi": 7.5,
+   "topcc": 10,
+   "denner": 6.95,
+   "lidlch": 4.45,
+   "migros": 5.95
+  },
+  "birra": {
+   "lidlch": 3.15,
+   "aldi": 2.75,
+   "migros": 9.6,
+   "topcc": 8.7,
+   "denner": 5
+  },
+  "acquagas": {
+   "aldi": 8.3,
+   "coop": 6.95,
+   "migros": 5.85,
+   "topcc": 4.95
+  }
+ },
  "indici": {},
- "indiciOsservati": {},
- "promo": {},
+ "indiciOsservati": {
+  "lidlch": {
+   "k": 0.93,
+   "n": 6
+  }
+ },
+ "promo": {
+  "carote": {
+   "p": 4.2,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cipolle": {
+   "p": 1.4,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "zucchine": {
+   "p": 1.75,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pomodori": {
+   "p": 2.35,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "peperoni": {
+   "p": 2.4,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "spinaci": {
+   "p": 4.55,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "broccoli": {
+   "p": 4.55,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cavolfiore": {
+   "p": 5.3,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "verza": {
+   "p": 4.15,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "sedano": {
+   "p": 2.45,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "funghi": {
+   "p": 2.85,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "fagiolini": {
+   "p": 7,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "piselli": {
+   "p": 3.15,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "minestrone": {
+   "p": 7.5,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "passata": {
+   "p": 1.95,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "mele": {
+   "p": 1.95,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "banane": {
+   "p": 3.1,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "arance": {
+   "p": 4.75,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pere": {
+   "p": 2.5,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "albicocche": {
+   "p": 6.2,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "fragole": {
+   "p": 2.45,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "kiwi": {
+   "p": 5.4,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "melone": {
+   "p": 6.6,
+   "riv": "aligro",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "limoni": {
+   "p": 0.9,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pettopollo": {
+   "p": 13.7,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cosciapollo": {
+   "p": 15.9,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "macinato": {
+   "p": 5.35,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "spezzatino": {
+   "p": 16,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "luganighetta": {
+   "p": 6.5,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "wurstel": {
+   "p": 3.5,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "proscrudo": {
+   "p": 3,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "salame": {
+   "p": 3.7,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "tonno": {
+   "p": 3.7,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "salmone": {
+   "p": 3.95,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "merluzzo": {
+   "p": 4.15,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "platessa": {
+   "p": 9.5,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "ceci": {
+   "p": 1.7,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "mozzarella": {
+   "p": 1.5,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "semiduro": {
+   "p": 6.5,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "ricotta": {
+   "p": 2.5,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "burro": {
+   "p": 3.25,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "panna": {
+   "p": 1.3,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "formaggino": {
+   "p": 3.55,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "riso": {
+   "p": 3.5,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pane": {
+   "p": 3.15,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "farina": {
+   "p": 1.9,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "polenta": {
+   "p": 4.85,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "couscous": {
+   "p": 1.45,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "gnocchi": {
+   "p": 6.5,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "latteveg": {
+   "p": 1.6,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "avena": {
+   "p": 6,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "biscotti": {
+   "p": 3.25,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "olio": {
+   "p": 7.45,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "oliosem": {
+   "p": 4,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "aceto": {
+   "p": 5,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "zucchero": {
+   "p": 3.8,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "dado": {
+   "p": 4.6,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pesto": {
+   "p": 3.7,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "marmellata": {
+   "p": 2.15,
+   "riv": "aldi",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "miele": {
+   "p": 13.25,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "maionese": {
+   "p": 3.9,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "caffe": {
+   "p": 9,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "te": {
+   "p": 2.25,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "mandorle": {
+   "p": 2.95,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "acqua": {
+   "p": 2.95,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "succo": {
+   "p": 2.15,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "spazzolino": {
+   "p": 1.2,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "rasoi": {
+   "p": 3.95,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "carnesecca_gr": {
+   "p": 8.4,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "treccia": {
+   "p": 2.35,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "sottaceti": {
+   "p": 5.45,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "mais_dolce2": {
+   "p": 2,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "sorbetto": {
+   "p": 3.45,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "energydrink": {
+   "p": 6,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "orata": {
+   "p": 5.95,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "gamberetti": {
+   "p": 7.95,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "fesa_tacchino": {
+   "p": 6.3,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "insalata_iceberg": {
+   "p": 6.35,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "misticanza": {
+   "p": 1.2,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pomodoro_ramo": {
+   "p": 2.6,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "brodo_veg_bio": {
+   "p": 4.6,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "succo_ace": {
+   "p": 1.85,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "salmerino": {
+   "p": 10.8,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "astice": {
+   "p": 24,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "faraona": {
+   "p": 19.65,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "sesamo": {
+   "p": 3.15,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "nachos": {
+   "p": 3.1,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "fagiolineri": {
+   "p": 4.7,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "hummus": {
+   "p": 1.75,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pita": {
+   "p": 3.35,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "arachidi": {
+   "p": 1.75,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "anatralaccata": {
+   "p": 19,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "seitan": {
+   "p": 4,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "lattavena": {
+   "p": 3.3,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "semichia": {
+   "p": 3.35,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "farina00": {
+   "p": 1.9,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pancarre": {
+   "p": 1.2,
+   "riv": "aldi",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "barbabietola": {
+   "p": 3.85,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "indivia": {
+   "p": 2,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "lamponi": {
+   "p": 7.7,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "frutasecmix": {
+   "p": 6.9,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "tacchinofette": {
+   "p": 9,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "bollito": {
+   "p": 9.45,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "salamella": {
+   "p": 3.8,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "capriolo": {
+   "p": 14.2,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cicoria": {
+   "p": 4.45,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "castagne": {
+   "p": 13.95,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cetrioli": {
+   "p": 2.15,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cavolini": {
+   "p": 2.8,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "songino": {
+   "p": 3.55,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "mais": {
+   "p": 1.35,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "edamame": {
+   "p": 4.4,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "fichi": {
+   "p": 4.15,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cachi": {
+   "p": 2.6,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "datteri": {
+   "p": 2.35,
+   "riv": "aldi",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "uvetta": {
+   "p": 3.5,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "tacchino": {
+   "p": 14.75,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "lonza": {
+   "p": 29.65,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pancetta": {
+   "p": 3.1,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cervo": {
+   "p": 12.3,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "trota": {
+   "p": 5.55,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "sardine": {
+   "p": 2.4,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "quark": {
+   "p": 0.9,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "emmental": {
+   "p": 4.9,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "raclette": {
+   "p": 9.95,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "fonduta": {
+   "p": 9.95,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "basmati": {
+   "p": 5.5,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "risointegrale": {
+   "p": 5,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "quinoa": {
+   "p": 5.8,
+   "riv": "aldi",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "orzo": {
+   "p": 3.8,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "farro": {
+   "p": 7.95,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "muesli": {
+   "p": 5.5,
+   "riv": "ottos",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "lattemandorla": {
+   "p": 1.6,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "succomela": {
+   "p": 1.3,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "curry": {
+   "p": 0.65,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "paprika": {
+   "p": 0.7,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "ketchup": {
+   "p": 2.7,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "brodoveg": {
+   "p": 4.6,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "zuccherocanna": {
+   "p": 4.7,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "capsule": {
+   "p": 20.15,
+   "riv": "aligro",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "filettomanzo": {
+   "p": 69.9,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "entrecote": {
+   "p": 25,
+   "riv": "prodega",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "coniglio": {
+   "p": 13.2,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "agnello": {
+   "p": 24.9,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "bresaola": {
+   "p": 8.4,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "mortadella": {
+   "p": 3.7,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "speck": {
+   "p": 2.85,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "salsicciagr": {
+   "p": 3.1,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "salmoneaff": {
+   "p": 4.65,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "gamberi": {
+   "p": 10.6,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "branzino": {
+   "p": 8.95,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cozze": {
+   "p": 4,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "parmigiano": {
+   "p": 2.1,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "gorgonzola": {
+   "p": 2.5,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "mascarpone": {
+   "p": 3.15,
+   "riv": "topcc",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "pannamontare": {
+   "p": 1.35,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "carnaroli": {
+   "p": 4.65,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "baguette": {
+   "p": 2.1,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "lievito": {
+   "p": 2.25,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "asparagi": {
+   "p": 8.25,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "carciofi": {
+   "p": 6.6,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "avocado": {
+   "p": 1.3,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "fruttibosco": {
+   "p": 7.7,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "ananas": {
+   "p": 2,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "anguria": {
+   "p": 6.6,
+   "riv": "aligro",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "senape": {
+   "p": 1.4,
+   "riv": "lidlch",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "patatine": {
+   "p": 4.9,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "balsamico": {
+   "p": 3.05,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "cacao": {
+   "p": 3.1,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "fondente": {
+   "p": 2.55,
+   "riv": "coop",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "vinobianco": {
+   "p": 3.75,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "prosecco": {
+   "p": 5.5,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "birra": {
+   "p": 5,
+   "riv": "denner",
+   "fino": "2026-12-15",
+   "da": "listino"
+  },
+  "acquagas": {
+   "p": 5.85,
+   "riv": "migros",
+   "fino": "2026-12-15",
+   "da": "listino"
+  }
+ },
  "carburanti": {
   "ch": {
    "benzina95": 1.81,
    "diesel": 2.21,
    "elettrico_kwh": 0.35,
    "fonte": "Skrimpers (rilevazioni TCS)",
-   "data": "2026-12-07",
+   "data": "2026-12-08",
    "fonte_benzina": "Skrimpers (rilevazioni TCS)",
    "mese": "2026-11",
    "fonte_diesel": "Skrimpers (rilevazioni TCS)",
@@ -5332,19 +8284,19 @@
    "plz": 6900
   },
   "it": {
-   "benzina": 1.889,
+   "benzina": 1.886,
    "diesel": 2.179,
    "fonte": "MIMIT",
-   "data": "2026-12-07",
+   "data": "2026-12-08",
    "zona": "Como, Varese, Lecco, Sondrio",
-   "campione": 1114,
+   "campione": 1111,
    "confronto": {
     "lombardia": {
-     "benzina": 1.886,
+     "benzina": 1.88,
      "diesel": 2.179
     },
     "italia": {
-     "benzina": 1.897,
+     "benzina": 1.889,
      "diesel": 2.179
     }
    }
@@ -5377,8 +8329,8 @@
   },
   "carote": {
    "g": "a",
-   "n": 6,
-   "sicurezza": 83,
+   "n": 5,
+   "sicurezza": 80,
    "fonte": "skrimpers"
   },
   "zucchine": {
@@ -5388,14 +8340,14 @@
   },
   "pomodori": {
    "g": "a",
-   "n": 8,
-   "sicurezza": 88,
+   "n": 6,
+   "sicurezza": 83,
    "fonte": "skrimpers"
   },
   "broccoli": {
    "g": "a",
-   "n": 5,
-   "sicurezza": 80,
+   "n": 4,
+   "sicurezza": 75,
    "fonte": "skrimpers"
   },
   "verza": {
@@ -5405,8 +8357,8 @@
   },
   "porri": {
    "g": "d",
-   "n": 6,
-   "sicurezza": 50,
+   "n": 5,
+   "sicurezza": 60,
    "fonte": "skrimpers"
   },
   "sedano": {
@@ -5422,14 +8374,14 @@
   },
   "piselli": {
    "g": "a",
-   "n": 8,
-   "sicurezza": 75,
+   "n": 7,
+   "sicurezza": 71,
    "fonte": "skrimpers"
   },
   "passata": {
    "g": "a",
    "n": 12,
-   "sicurezza": 83,
+   "sicurezza": 67,
    "fonte": "skrimpers"
   },
   "pesche": {
@@ -5439,14 +8391,14 @@
   },
   "limoni": {
    "g": "d",
-   "n": 9,
-   "sicurezza": 33,
+   "n": 7,
+   "sicurezza": 29,
    "fonte": "skrimpers"
   },
   "wurstel": {
    "g": "e",
-   "n": 8,
-   "sicurezza": 63,
+   "n": 7,
+   "sicurezza": 71,
    "fonte": "skrimpers"
   },
   "prosccotto": {
@@ -5460,9 +8412,9 @@
    "sicurezza": 80
   },
   "tonno": {
-   "g": "e",
-   "n": 5,
-   "sicurezza": 40,
+   "g": "c",
+   "n": 6,
+   "sicurezza": 33,
    "fonte": "skrimpers"
   },
   "merluzzo": {
@@ -5473,7 +8425,7 @@
   "lenticchie": {
    "g": "b",
    "n": 8,
-   "sicurezza": 63,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "ceci": {
@@ -5496,18 +8448,18 @@
   "latte": {
    "g": "c",
    "n": 9,
-   "sicurezza": 44,
+   "sicurezza": 56,
    "fonte": "skrimpers"
   },
   "grattugiato": {
    "g": "d",
-   "n": 22,
-   "sicurezza": 64
+   "n": 23,
+   "sicurezza": 65
   },
   "ricotta": {
    "g": "c",
-   "n": 14,
-   "sicurezza": 64,
+   "n": 13,
+   "sicurezza": 69,
    "fonte": "skrimpers"
   },
   "burro": {
@@ -5535,8 +8487,8 @@
   },
   "gnocchi": {
    "g": "c",
-   "n": 13,
-   "sicurezza": 92,
+   "n": 14,
+   "sicurezza": 93,
    "fonte": "skrimpers"
   },
   "pizzasurg": {
@@ -5569,8 +8521,8 @@
   },
   "aglio": {
    "g": "d",
-   "n": 4,
-   "sicurezza": 100,
+   "n": 5,
+   "sicurezza": 80,
    "fonte": "skrimpers"
   },
   "peperoni": {
@@ -5585,8 +8537,8 @@
   },
   "minestrone": {
    "g": "a",
-   "n": 13,
-   "sicurezza": 77,
+   "n": 14,
+   "sicurezza": 79,
    "fonte": "skrimpers"
   },
   "pelati": {
@@ -5602,24 +8554,26 @@
   },
   "mandarini": {
    "g": "d",
-   "n": 13,
-   "sicurezza": 85
+   "n": 14,
+   "sicurezza": 86
   },
   "pere": {
    "g": "c",
+   "n": 5,
+   "sicurezza": 60,
+   "fonte": "skrimpers"
+  },
+  "uva": {
+   "g": "e",
    "n": 4,
    "sicurezza": 50,
    "fonte": "skrimpers"
   },
-  "uva": {
-   "g": "d",
-   "n": 22,
-   "sicurezza": 73
-  },
   "salmone": {
-   "g": "a",
-   "n": 22,
-   "sicurezza": 50
+   "g": "d",
+   "n": 5,
+   "sicurezza": 60,
+   "fonte": "skrimpers"
   },
   "yogurtnat": {
    "g": "a",
@@ -5627,9 +8581,9 @@
    "sicurezza": 50
   },
   "panna": {
-   "g": "d",
-   "n": 11,
-   "sicurezza": 55,
+   "g": "c",
+   "n": 10,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "riso": {
@@ -5657,20 +8611,20 @@
   },
   "pesto": {
    "g": "e",
-   "n": 13,
-   "sicurezza": 54,
+   "n": 12,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "marmellata": {
    "g": "d",
-   "n": 10,
-   "sicurezza": 70,
+   "n": 12,
+   "sicurezza": 75,
    "fonte": "skrimpers"
   },
   "miele": {
    "g": "c",
-   "n": 8,
-   "sicurezza": 63,
+   "n": 10,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "cremacacao": {
@@ -5692,7 +8646,7 @@
   "mandorle": {
    "g": "e",
    "n": 7,
-   "sicurezza": 57,
+   "sicurezza": 71,
    "fonte": "skrimpers"
   },
   "orata": {
@@ -5798,8 +8752,9 @@
   },
   "nori": {
    "g": "e",
-   "n": 5,
-   "sicurezza": 40
+   "n": 9,
+   "sicurezza": 33,
+   "fonte": "skrimpers"
   },
   "miso": {
    "g": "e",
@@ -5933,7 +8888,7 @@
   "sciroppoacero": {
    "g": "e",
    "n": 6,
-   "sicurezza": 33,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "salsapomodoroP": {
@@ -5957,9 +8912,9 @@
    "sicurezza": 67
   },
   "castagne": {
-   "g": "d",
-   "n": 14,
-   "sicurezza": 43,
+   "g": "c",
+   "n": 13,
+   "sicurezza": 38,
    "fonte": "skrimpers"
   },
   "paneseg": {
@@ -5991,8 +8946,8 @@
   },
   "ciliegie": {
    "g": "c",
-   "n": 6,
-   "sicurezza": 83,
+   "n": 5,
+   "sicurezza": 80,
    "fonte": "skrimpers"
   },
   "mango": {
@@ -6022,15 +8977,15 @@
    "sicurezza": 72
   },
   "pancetta": {
-   "g": "d",
-   "n": 5,
-   "sicurezza": 60,
+   "g": "e",
+   "n": 6,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "acciughe": {
    "g": "d",
-   "n": 5,
-   "sicurezza": 40,
+   "n": 7,
+   "sicurezza": 43,
    "fonte": "skrimpers"
   },
   "surimi": {
@@ -6083,14 +9038,14 @@
   },
   "muesli": {
    "g": "c",
-   "n": 12,
-   "sicurezza": 58,
+   "n": 11,
+   "sicurezza": 64,
    "fonte": "skrimpers"
   },
   "burroarachidi": {
-   "g": "e",
-   "n": 10,
-   "sicurezza": 30,
+   "g": "c",
+   "n": 4,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "cerealicioc": {
@@ -6208,9 +9163,9 @@
    "fonte": "skrimpers"
   },
   "ananas": {
-   "g": "c",
-   "n": 6,
-   "sicurezza": 33,
+   "g": "a",
+   "n": 7,
+   "sicurezza": 43,
    "fonte": "skrimpers"
   },
   "pinoli": {
@@ -6224,9 +9179,9 @@
    "sicurezza": 33
   },
   "spinaci": {
-   "g": "a",
+   "g": "c",
    "n": 7,
-   "sicurezza": 57,
+   "sicurezza": 43,
    "fonte": "skrimpers"
   },
   "zucca": {
@@ -6236,8 +9191,8 @@
   },
   "fagiolini": {
    "g": "a",
-   "n": 19,
-   "sicurezza": 79
+   "n": 20,
+   "sicurezza": 80
   },
   "arance": {
    "g": "c",
@@ -6259,20 +9214,19 @@
   },
   "salame": {
    "g": "e",
-   "n": 4,
-   "sicurezza": 100,
-   "fonte": "skrimpers"
+   "n": 17,
+   "sicurezza": 94
   },
   "bastoncini": {
    "g": "d",
-   "n": 6,
+   "n": 8,
    "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "mozzarella": {
    "g": "c",
-   "n": 13,
-   "sicurezza": 92,
+   "n": 14,
+   "sicurezza": 93,
    "fonte": "skrimpers"
   },
   "mele": {
@@ -6307,8 +9261,8 @@
   },
   "formaggino": {
    "g": "d",
-   "n": 10,
-   "sicurezza": 70,
+   "n": 11,
+   "sicurezza": 73,
    "fonte": "skrimpers"
   },
   "uova": {
@@ -6331,8 +9285,8 @@
   },
   "avena": {
    "g": "a",
-   "n": 10,
-   "sicurezza": 80,
+   "n": 11,
+   "sicurezza": 73,
    "fonte": "skrimpers"
   },
   "oliosem": {
@@ -6421,8 +9375,8 @@
   },
   "quark": {
    "g": "c",
-   "n": 11,
-   "sicurezza": 55,
+   "n": 12,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "skyr": {
@@ -6433,8 +9387,8 @@
   },
   "fonduta": {
    "g": "d",
-   "n": 6,
-   "sicurezza": 50,
+   "n": 5,
+   "sicurezza": 60,
    "fonte": "skrimpers"
   },
   "risointegrale": {
@@ -6445,8 +9399,8 @@
   },
   "quinoa": {
    "g": "a",
-   "n": 11,
-   "sicurezza": 45,
+   "n": 10,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "melanzane": {
@@ -6487,13 +9441,13 @@
   },
   "cottage": {
    "g": "b",
-   "n": 23,
-   "sicurezza": 48
+   "n": 24,
+   "sicurezza": 54
   },
   "cerealiint": {
    "g": "a",
-   "n": 25,
-   "sicurezza": 36
+   "n": 24,
+   "sicurezza": 38
   },
   "tortillaschips": {
    "g": "c",
@@ -6502,7 +9456,7 @@
   },
   "acqua": {
    "g": "a",
-   "n": 4,
+   "n": 5,
    "sicurezza": 100,
    "fonte": "skrimpers"
   },
@@ -6526,20 +9480,20 @@
   },
   "curry": {
    "g": "d",
-   "n": 8,
+   "n": 4,
    "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "paprika": {
    "g": "d",
-   "n": 8,
-   "sicurezza": 88,
+   "n": 9,
+   "sicurezza": 78,
    "fonte": "skrimpers"
   },
   "cannella": {
    "g": "a",
-   "n": 5,
-   "sicurezza": 40,
+   "n": 4,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "zuccherocanna": {
@@ -6562,8 +9516,8 @@
   },
   "gamberi": {
    "g": "d",
-   "n": 5,
-   "sicurezza": 60,
+   "n": 6,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "yogurtgreco": {
@@ -6586,8 +9540,8 @@
   },
   "senape": {
    "g": "d",
-   "n": 16,
-   "sicurezza": 50,
+   "n": 15,
+   "sicurezza": 47,
    "fonte": "skrimpers"
   },
   "balsamico": {
@@ -6599,7 +9553,7 @@
   "cacao": {
    "g": "e",
    "n": 4,
-   "sicurezza": 75,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "fondente": {
@@ -6623,7 +9577,7 @@
   "cervelas": {
    "g": "e",
    "n": 25,
-   "sicurezza": 68
+   "sicurezza": 64
   },
   "tonnoolio": {
    "g": "d",
@@ -6652,8 +9606,8 @@
   },
   "salsateriyaki": {
    "g": "e",
-   "n": 18,
-   "sicurezza": 56
+   "n": 19,
+   "sicurezza": 63
   },
   "gelatoveg": {
    "g": "d",
@@ -6703,8 +9657,8 @@
   },
   "energydrink": {
    "g": "e",
-   "n": 7,
-   "sicurezza": 43,
+   "n": 8,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "gamberetti": {
@@ -6732,15 +9686,15 @@
    "fonte": "skrimpers"
   },
   "pita": {
-   "g": "d",
-   "n": 4,
-   "sicurezza": 50,
+   "g": "c",
+   "n": 12,
+   "sicurezza": 42,
    "fonte": "skrimpers"
   },
   "arachidi": {
    "g": "c",
-   "n": 7,
-   "sicurezza": 71,
+   "n": 5,
+   "sicurezza": 100,
    "fonte": "skrimpers"
   },
   "barbabietola": {
@@ -6780,7 +9734,7 @@
    "fonte": "skrimpers"
   },
   "capriolo": {
-   "g": "d",
+   "g": "e",
    "n": 6,
    "sicurezza": 33,
    "fonte": "skrimpers"
@@ -6805,8 +9759,8 @@
   },
   "fichi": {
    "g": "c",
-   "n": 10,
-   "sicurezza": 70,
+   "n": 9,
+   "sicurezza": 78,
    "fonte": "skrimpers"
   },
   "melagrana": {
@@ -6816,9 +9770,9 @@
    "fonte": "skrimpers"
   },
   "datteri": {
-   "g": "d",
-   "n": 6,
-   "sicurezza": 50,
+   "g": "c",
+   "n": 5,
+   "sicurezza": 60,
    "fonte": "skrimpers"
   },
   "lonza": {
@@ -6829,20 +9783,20 @@
   },
   "lattemandorla": {
    "g": "b",
-   "n": 20,
-   "sicurezza": 40,
+   "n": 21,
+   "sicurezza": 38,
    "fonte": "skrimpers"
   },
   "tefreddo": {
    "g": "c",
-   "n": 7,
-   "sicurezza": 43,
+   "n": 6,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "patatine": {
    "g": "d",
-   "n": 15,
-   "sicurezza": 60,
+   "n": 14,
+   "sicurezza": 64,
    "fonte": "skrimpers"
   },
   "popcorn": {
@@ -6868,14 +9822,14 @@
   },
   "mais_dolce2": {
    "g": "c",
-   "n": 16,
-   "sicurezza": 44,
+   "n": 14,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "mais": {
    "g": "c",
-   "n": 16,
-   "sicurezza": 44,
+   "n": 14,
+   "sicurezza": 50,
    "fonte": "skrimpers"
   },
   "camembert": {
@@ -7163,10 +10117,41 @@
   }
  ],
  "rapporto": {
-  "data": "2026-12-07",
-  "fonti": [],
+  "data": "2026-12-08",
+  "fonti": [
+   {
+    "id": "off-prices-ch",
+    "stato": "ok",
+    "osservazioni": 964
+   },
+   {
+    "id": "off-prices-it",
+    "stato": "ok",
+    "osservazioni": 3908
+   },
+   {
+    "id": "skrimpers",
+    "stato": "ok",
+    "prodotti": 260,
+    "promozioni": 174,
+    "nutri": 141
+   }
+  ],
   "cambioEUR": 0.9259,
   "cambioUSDCHF": 0.8522,
-  "copertura": {}
+  "copertura": {
+   "Migros": 389,
+   "Coop": 158,
+   "Lidl": 46,
+   "Coop Maladière": 40,
+   "Métropole Centre": 37,
+   "La Maladière centre": 37,
+   "Denner": 31,
+   "Aldi Suisse": 23,
+   "Migros Serrières": 20,
+   "Coop City": 7,
+   "Manor": 7,
+   "Seelan Market": 6
+  }
  }
 }

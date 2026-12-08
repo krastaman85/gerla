@@ -1,42 +1,42 @@
 {
  "versione": 1,
- "data": "2026-12-01",
+ "data": "2026-12-08",
  "negozi": {
   "migros": {
-   "prodotti": 12622,
-   "kb": 1422
+   "prodotti": 12803,
+   "kb": 1441
   },
   "coop": {
-   "prodotti": 15210,
-   "kb": 1655
+   "prodotti": 15367,
+   "kb": 1671
   },
   "aldi": {
-   "prodotti": 1686,
-   "kb": 187
+   "prodotti": 1659,
+   "kb": 183
   },
   "lidl": {
-   "prodotti": 1714,
-   "kb": 156
+   "prodotti": 1707,
+   "kb": 155
   },
   "denner": {
-   "prodotti": 749,
-   "kb": 77
+   "prodotti": 832,
+   "kb": 89
   },
   "ottos": {
-   "prodotti": 4044,
-   "kb": 443
+   "prodotti": 4182,
+   "kb": 458
   },
   "prodega": {
-   "prodotti": 10278,
-   "kb": 1243
+   "prodotti": 10524,
+   "kb": 1273
   },
   "aligro": {
-   "prodotti": 1211,
-   "kb": 120
+   "prodotti": 1315,
+   "kb": 131
   },
   "topcc": {
-   "prodotti": 6561,
-   "kb": 716
+   "prodotti": 6598,
+   "kb": 720
   }
  }
 }
