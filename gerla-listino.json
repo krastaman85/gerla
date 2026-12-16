@@ -1,7 +1,7 @@
 {
  "versione": 3,
- "data": "2026-12-15",
- "generato": "2026-12-16T00:16:40.247Z",
+ "data": "2026-12-16",
+ "generato": "2026-12-16T01:08:04.787Z",
  "nota": "Listino Gerla. Prezzi 'verificato' incrociati con fonti aperte; gli altri sono valori di riferimento da correggere allo scaffale.",
  "cambioEUR": 0.9321,
  "prezzi": {
@@ -5242,103 +5242,7 @@
    "q": "riferimento"
   }
  },
- "prezziRiv": {
-  "latte": {
-   "migros": 1.95,
-   "coop": 2.05
-  },
-  "pettopollo": {
-   "coop": 23.85
-  },
-  "burro": {
-   "migros": 4.9
-  },
-  "pomodori": {
-   "coop": 5,
-   "migros": 4.5,
-   "aldi": 4.75
-  },
-  "mele": {
-   "migros": 5.6
-  },
-  "tortillaschips": {
-   "migros": 4.8
-  },
-  "farina": {
-   "migros": 3.4,
-   "coop": 3.2
-  },
-  "yogurtnat": {
-   "migros": 3.65,
-   "coop": 2.2,
-   "aldi": 1.8,
-   "lidlch": 2.1
-  },
-  "tomme": {
-   "migros": 7.5
-  },
-  "biscotti": {
-   "migros": 10.3
-  },
-  "tonno": {
-   "coop": 8.15
-  },
-  "olio": {
-   "lidlch": 10,
-   "migros": 21.9,
-   "esselunga": 25.75
-  },
-  "pane": {
-   "coop": 4.25
-  },
-  "frutta_secca_snack": {
-   "migros": 9.1
-  },
-  "tofu": {
-   "coop": 3.65
-  },
-  "baguette": {
-   "coop": 1.2
-  },
-  "burrata": {
-   "migros": 4.1
-  },
-  "olive_verdi": {
-   "coop": 3.75
-  },
-  "avocado": {
-   "coop": 2.1
-  },
-  "mozzarella": {
-   "migros": 0.85,
-   "coop": 0.85,
-   "denner": 0.85
-  },
-  "caffe": {
-   "migros": 7
-  },
-  "burgerveg": {
-   "migros": 4.9
-  },
-  "gelato": {
-   "migros": 5.95
-  },
-  "dessertcucchiaio": {
-   "migros": 3.95
-  },
-  "pesto": {
-   "migros": 4.4
-  },
-  "cioccolato": {
-   "migros": 0.55
-  },
-  "schublig": {
-   "denner": 9.45
-  },
-  "camembert": {
-   "lidlch": 1.9
-  }
- },
+ "prezziRiv": {},
  "indici": {},
  "indiciOsservati": {},
  "promo": {},
@@ -5348,7 +5252,7 @@
    "diesel": 2.11,
    "elettrico_kwh": 0.35,
    "fonte": "Trading Economics (benzina), riferimento (diesel)",
-   "data": "2026-12-15",
+   "data": "2026-12-16",
    "fonte_benzina": "Trading Economics",
    "mese": "2026-11",
    "fonte_diesel": "valore di riferimento"
@@ -7204,41 +7108,10 @@
   }
  ],
  "rapporto": {
-  "data": "2026-12-15",
-  "fonti": [
-   {
-    "id": "off-prices-ch",
-    "stato": "ok",
-    "osservazioni": 962
-   },
-   {
-    "id": "off-prices-it",
-    "stato": "ok",
-    "osservazioni": 2730
-   },
-   {
-    "id": "skrimpers",
-    "stato": "ok",
-    "prodotti": 0,
-    "promozioni": 0,
-    "nutri": 0
-   }
-  ],
+  "data": "2026-12-16",
+  "fonti": [],
   "cambioEUR": 0.9321,
   "cambioUSDCHF": 0.8684,
-  "copertura": {
-   "Migros": 388,
-   "Coop": 158,
-   "Lidl": 43,
-   "Coop Maladière": 40,
-   "Métropole Centre": 36,
-   "La Maladière centre": 35,
-   "Denner": 31,
-   "Aldi Suisse": 23,
-   "Migros Serrières": 20,
-   "Manor": 8,
-   "Coop City": 7,
-   "Seelan Market": 6
-  }
+  "copertura": {}
  }
 }
