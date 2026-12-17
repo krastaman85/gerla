@@ -1,7 +1,7 @@
 {
  "versione": 3,
- "data": "2026-12-16",
- "generato": "2026-12-16T15:56:31.384Z",
+ "data": "2026-12-17",
+ "generato": "2026-12-17T11:38:29.992Z",
  "nota": "Listino Gerla. Prezzi 'verificato' incrociati con fonti aperte; gli altri sono valori di riferimento da correggere allo scaffale.",
  "cambioEUR": 0.9326,
  "prezzi": {
@@ -5252,7 +5252,7 @@
    "diesel": 2.11,
    "elettrico_kwh": 0.35,
    "fonte": "Trading Economics (benzina), riferimento (diesel)",
-   "data": "2026-12-16",
+   "data": "2026-12-17",
    "fonte_benzina": "Trading Economics",
    "mese": "2026-11",
    "fonte_diesel": "valore di riferimento"
@@ -7108,7 +7108,7 @@
   }
  ],
  "rapporto": {
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "fonti": [],
   "cambioEUR": 0.9326,
   "cambioUSDCHF": 0.8713,
