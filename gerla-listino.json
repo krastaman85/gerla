@@ -1,9 +1,9 @@
 {
  "versione": 3,
- "data": "2026-12-17",
- "generato": "2026-12-17T11:38:29.992Z",
+ "data": "2026-12-18",
+ "generato": "2026-12-18T11:15:27.181Z",
  "nota": "Listino Gerla. Prezzi 'verificato' incrociati con fonti aperte; gli altri sono valori di riferimento da correggere allo scaffale.",
- "cambioEUR": 0.9326,
+ "cambioEUR": 0.9302,
  "prezzi": {
   "patate": 4.4,
   "carote": 2.2,
@@ -5248,30 +5248,30 @@
  "promo": {},
  "carburanti": {
   "ch": {
-   "benzina95": 1.96,
+   "benzina95": 1.954,
    "diesel": 2.11,
    "elettrico_kwh": 0.35,
    "fonte": "Trading Economics (benzina), riferimento (diesel)",
-   "data": "2026-12-17",
+   "data": "2026-12-18",
    "fonte_benzina": "Trading Economics",
    "mese": "2026-11",
    "fonte_diesel": "valore di riferimento"
   },
   "it": {
-   "benzina": 1.879,
-   "diesel": 2.149,
+   "benzina": 1.869,
+   "diesel": 2.14,
    "fonte": "MIMIT",
-   "data": "2026-12-16",
+   "data": "2026-12-18",
    "zona": "Como, Varese, Lecco, Sondrio",
-   "campione": 1115,
+   "campione": 1112,
    "confronto": {
     "lombardia": {
-     "benzina": 1.879,
-     "diesel": 2.149
+     "benzina": 1.869,
+     "diesel": 2.14
     },
     "italia": {
      "benzina": 1.879,
-     "diesel": 2.15
+     "diesel": 2.14
     }
    }
   },
@@ -5281,7 +5281,7 @@
      "usd": 2.25,
      "mese": "2026-11",
      "valuta": "USD",
-     "chf": 1.96
+     "chf": 1.954
     }
    },
    "it": {
@@ -5289,7 +5289,7 @@
      "usd": 2.22,
      "mese": "2026-11",
      "valuta": "USD",
-     "eur": 2.074
+     "eur": 2.073
     }
    }
   }
@@ -7108,10 +7108,10 @@
   }
  ],
  "rapporto": {
-  "data": "2026-12-17",
+  "data": "2026-12-18",
   "fonti": [],
-  "cambioEUR": 0.9326,
-  "cambioUSDCHF": 0.8713,
+  "cambioEUR": 0.9302,
+  "cambioUSDCHF": 0.8685,
   "copertura": {}
  }
 }
