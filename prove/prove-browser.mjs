@@ -129,15 +129,23 @@ const off = !DATI.promozioni ? null : await pg.evaluate(async () => {
   const base = num();
   S.filtroOff.sconto = 50; await renderPromoVere(true); const sconto = num();
   S.filtroOff.sconto = 0; S.filtroOff.quando = "oggi"; await renderPromoVere(true); const scadenza = num();
+  S.filtroOff.quando = "settimana"; await renderPromoVere(true); const settimana = num();
   S.filtroOff.quando = "tutte"; S.filtroOff.q = "formaggio"; await renderPromoVere(true); const cerca = num();
   S.filtroOff.q = ""; await renderPromoVere(true);
-  return { base, sconto, scadenza, cerca };
+  return { base, sconto, scadenza, settimana, cerca };
 });
 if (!off) salta("filtri delle offerte", "manca gerla-promozioni.json");
 else {
   ok("le offerte si caricano", off.base > 0, `${off.base}`);
   ok("filtro sconto minimo", off.sconto > 0 && off.sconto < off.base, `${off.sconto}`);
-  ok("filtro scadenza", off.scadenza > 0 && off.scadenza <= off.base, `${off.scadenza}`);
+  // Quante offerte scadono oggi o domani secondo i dati: il risultato del filtro dipende dal giorno della prova.
+  const giorno = d => d.toISOString().slice(0, 10);
+  const oggi = new Date(), domani = new Date(Date.now() + 864e5);
+  const scadenze = JSON.parse(fs.readFileSync(path.join(RADICE, "gerla-promozioni.json"), "utf8")).scadenze || {};
+  const attese = Object.entries(scadenze)
+    .filter(([d]) => d === giorno(oggi) || d === giorno(domani)).reduce((t, [, n]) => t + n, 0);
+  ok("filtro scadenza", off.scadenza <= off.settimana && off.settimana <= off.base && (attese > 0 || off.scadenza === 0),
+     `oggi o domani ${off.scadenza} (attese dai dati ${attese}), entro 7 giorni ${off.settimana}`);
   ok("ricerca in italiano su nomi tedeschi", off.cerca > 0 && off.cerca < off.base, `formaggio → ${off.cerca}`);
 }
 
