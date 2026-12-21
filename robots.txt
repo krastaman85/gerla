@@ -1,0 +1,16 @@
+# gerla.diasio.ch: app personale, non indicizzata (meta robots noindex nelle pagine).
+# La scansione resta permessa perché i motori devono leggere il noindex per togliere le pagine.
+User-agent: *
+Allow: /
+
+# Crawler di addestramento IA: esclusi (scelta di Davide, 21.12.2026).
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: anthropic-ai
+User-agent: ClaudeBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-training-data-crawler
+Disallow: /

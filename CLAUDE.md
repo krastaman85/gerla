@@ -13,6 +13,7 @@ Gerla decide cosa cucinare, calcola quanto costa nei negozi che frequenti e dice
 
 ## Regole
 - Skrimpers è la fonte principale dei prezzi: interfaccia pubblica non documentata, interrogata con parsimonia (circa 500 richieste a settimana). **Prima di usarla in un progetto pubblico va chiesto il permesso.** Non aumentare la frequenza.
+- **Non indicizzata (decisione di Davide del 21.12.2026)**: finché Skrimpers non dà il permesso, `index.html` e `gerla.html` devono contenere `<meta name="robots" content="noindex, nofollow">` e Gerla non si promuove (niente sitemap, niente llms.txt). Ogni nuova versione di `gerla.html` mandata a Davide deve mantenere quella riga, altrimenti `aggiorna-gerla.bat` la toglie dal sito.
 - Chi ha installato l'app vede «Aggiorna» solo se il flusso quotidiano aggiorna la versione del service worker: se cambi `gerla.html`, ricorda che il flusso lo gestisce da sé.
 - L'utente pubblica gli aggiornamenti dell'app dal proprio PC con `aggiorna-gerla.bat` (cartella locale `Documenti\GitHub\gerla`, file presi da Download). Nessuna credenziale o token passa in conversazione (vedi `PUBBLICARE.md`).
 
