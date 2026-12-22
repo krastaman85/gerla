@@ -1,7 +1,7 @@
 {
  "versione": 3,
  "data": "2026-12-22",
- "generato": "2026-12-22T11:10:22.203Z",
+ "generato": "2026-12-22T12:38:29.088Z",
  "nota": "Listino Gerla. Prezzi 'verificato' incrociati con fonti aperte; gli altri sono valori di riferimento da correggere allo scaffale.",
  "cambioEUR": 0.9277,
  "prezzi": {
@@ -5238,119 +5238,9 @@
    "q": "riferimento"
   }
  },
- "prezziRiv": {
-  "latte": {
-   "lidlch": 2.3,
-   "migros": 1.95,
-   "coop": 2.05
-  },
-  "pettopollo": {
-   "coop": 23.85
-  },
-  "burro": {
-   "migros": 4.9
-  },
-  "pomodori": {
-   "coop": 5,
-   "migros": 4.5,
-   "aldi": 4.75
-  },
-  "mele": {
-   "migros": 5.6
-  },
-  "tortillaschips": {
-   "migros": 4.8
-  },
-  "farina": {
-   "migros": 3.4,
-   "coop": 3.2
-  },
-  "yogurtnat": {
-   "migros": 3.65,
-   "coop": 2.2,
-   "aldi": 1.8
-  },
-  "tomme": {
-   "migros": 7.5
-  },
-  "biscotti": {
-   "migros": 7.25
-  },
-  "tonno": {
-   "coop": 8.15
-  },
-  "olio": {
-   "lidlch": 10,
-   "migros": 21.9,
-   "esselunga": 25.6
-  },
-  "pane": {
-   "coop": 4.25
-  },
-  "cottage": {
-   "migros": 1.15
-  },
-  "frutta_secca_snack": {
-   "migros": 9.1
-  },
-  "tofu": {
-   "coop": 3.65
-  },
-  "baguette": {
-   "coop": 1.2
-  },
-  "burrata": {
-   "migros": 4.1
-  },
-  "muesli": {
-   "migros": 5.5
-  },
-  "olive_verdi": {
-   "coop": 3.75
-  },
-  "avocado": {
-   "coop": 2.1
-  },
-  "mozzarella": {
-   "coop": 0.85,
-   "migros": 0.85,
-   "denner": 0.85
-  },
-  "caffe": {
-   "migros": 7
-  },
-  "dessertcucchiaio": {
-   "migros": 3.95
-  },
-  "gelato": {
-   "migros": 5.5
-  },
-  "zucchero": {
-   "migros": 2.3
-  },
-  "pesto": {
-   "migros": 4.4
-  },
-  "burgerveg": {
-   "migros": 4.95
-  },
-  "cioccolato": {
-   "migros": 0.55
-  },
-  "schublig": {
-   "denner": 9.45
-  },
-  "camembert": {
-   "lidlch": 1.9
-  }
- },
+ "prezziRiv": {},
  "indici": {},
- "indiciOsservati": {
-  "carrefour": {
-   "k": 0.82,
-   "n": 8
-  }
- },
+ "indiciOsservati": {},
  "promo": {},
  "carburanti": {
   "ch": {
@@ -7198,40 +7088,9 @@
  ],
  "rapporto": {
   "data": "2026-12-22",
-  "fonti": [
-   {
-    "id": "off-prices-ch",
-    "stato": "ok",
-    "osservazioni": 967
-   },
-   {
-    "id": "off-prices-it",
-    "stato": "ok",
-    "osservazioni": 4121
-   },
-   {
-    "id": "skrimpers",
-    "stato": "ok",
-    "prodotti": 0,
-    "promozioni": 0,
-    "nutri": 0
-   }
-  ],
+  "fonti": [],
   "cambioEUR": 0.9277,
   "cambioUSDCHF": 0.8664,
-  "copertura": {
-   "Migros": 393,
-   "Coop": 157,
-   "Lidl": 44,
-   "Coop Maladière": 42,
-   "La Maladière centre": 37,
-   "Métropole Centre": 34,
-   "Denner": 31,
-   "Aldi Suisse": 23,
-   "Migros Serrières": 20,
-   "Coop City": 7,
-   "Manor": 7,
-   "Seelan Market": 6
-  }
+  "copertura": {}
  }
 }
