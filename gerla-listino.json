@@ -1,7 +1,7 @@
 {
  "versione": 3,
- "data": "2027-01-01",
- "generato": "2027-01-01T13:36:48.232Z",
+ "data": "2027-01-02",
+ "generato": "2027-01-02T12:09:13.950Z",
  "nota": "Listino Gerla. Prezzi 'verificato' incrociati con fonti aperte; gli altri sono valori di riferimento da correggere allo scaffale.",
  "cambioEUR": 0.9209,
  "prezzi": {
@@ -5246,16 +5246,16 @@
    "diesel": 2.11,
    "elettrico_kwh": 0.35,
    "fonte": "Trading Economics (benzina), riferimento (diesel)",
-   "data": "2027-01-01",
+   "data": "2027-01-02",
    "fonte_benzina": "Trading Economics",
    "mese": "2026-12",
    "fonte_diesel": "valore di riferimento"
   },
   "it": {
-   "benzina": 1.866,
+   "benzina": 1.859,
    "diesel": 2.129,
    "fonte": "MIMIT",
-   "data": "2027-01-01",
+   "data": "2027-01-02",
    "zona": "Como, Varese, Lecco, Sondrio",
    "campione": 1117,
    "confronto": {
@@ -5265,7 +5265,7 @@
     },
     "italia": {
      "benzina": 1.869,
-     "diesel": 2.13
+     "diesel": 2.129
     }
    }
   },
@@ -7074,7 +7074,7 @@
   }
  ],
  "rapporto": {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "fonti": [],
   "cambioEUR": 0.9209,
   "cambioUSDCHF": 0.87,
